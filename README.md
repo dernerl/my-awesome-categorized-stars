@@ -1,8 +1,8 @@
 # 🌟 Meine kategorisierten GitHub Stars
 
-📊 **235 Repositories** in **23 Kategorien**
+📊 **237 Repositories** in **23 Kategorien**
 
-🕐 *Letzte Aktualisierung: 19.12.2026 um 10:40 Uhr*
+🕐 *Letzte Aktualisierung: 20.12.2026 um 10:44 Uhr*
 
 🤖 *Generiert mit [Gemini 3.5 Flash](https://deepmind.google/technologies/gemini/) von Google*
 
@@ -10,203 +10,189 @@
 
 ## 📑 Inhaltsverzeichnis
 
-- [Kuratierte Ressourcen-Listen (Awesome Lists)](#kuratierte-ressourcen-listen-(awesome-lists)) (15)
-- [PowerShell-Administration & Windows-Tools](#powershell-administration--windows-tools) (14)
-- [KI-Agenten & Autonome Frameworks](#ki-agenten--autonome-frameworks) (13)
-- [Agenten-Erweiterungen & Skill-Bibliotheken](#agenten-erweiterungen--skill-bibliotheken) (13)
-- [Entwickler-Assistenten & Terminal-Tools](#entwickler-assistenten--terminal-tools) (13)
-- [MCP-Protokoll & Server-Integrationen](#mcp-protokoll--server-integrationen) (12)
-- [Workflow-Automatisierung & Cloud-Deployment](#workflow-automatisierung--cloud-deployment) (12)
-- [LLM-Inferenz & Modell-Laufzeitumgebungen](#llm-inferenz--modell-laufzeitumgebungen) (11)
-- [Netzwerk, Storage & Server-Dienste](#netzwerk,-storage--server-dienste) (11)
-- [Design-Generierung & Visuelle Medien](#design-generierung--visuelle-medien) (10)
-- [macOS-Systemwerkzeuge & Client-Management](#macos-systemwerkzeuge--client-management) (10)
-- [Anwendungs-Produktivität & Spezialsoftware](#anwendungs-produktivität--spezialsoftware) (10)
-- [Wissenssammlungen, Dokumentation & Lernmaterialien](#wissenssammlungen,-dokumentation--lernmaterialien) (10)
-- [Kontext-Engineering & Spezifikationsgestützte Entwicklung](#kontext-engineering--spezifikationsgestützte-entwicklung) (9)
-- [RAG, Wissensdatenbanken & Daten-Verarbeitung](#rag,-wissensdatenbanken--daten-verarbeitung) (9)
-- [Frontend-UI & Anwendungsentwicklung](#frontend-ui--anwendungsentwicklung) (9)
-- [Entra ID & Identity Management](#entra-id--identity-management) (9)
-- [Microsoft Intune & Endpoint Management](#microsoft-intune--endpoint-management) (9)
-- [System-Hardening & Sicherheits-Auditing](#system-hardening--sicherheits-auditing) (9)
-- [Developer-CLI, SDKs & APIs](#developer-cli,-sdks--apis) (9)
-- [Spiele, Emulation & Unterhaltung](#spiele,-emulation--unterhaltung) (7)
-- [Offensive Security & Schwachstellen-Analyse](#offensive-security--schwachstellen-analyse) (6)
-- [CrowdStrike & Endpoint Protection Tools](#crowdstrike--endpoint-protection-tools) (5)
+- [Agenten-Erweiterungen & Skill-Kataloge](#agenten-erweiterungen--skill-kataloge) (13)
+- [PowerShell & Windows-Administration](#powershell--windows-administration) (13)
+- [Cloud-Infrastruktur & DevOps-Automatisierung](#cloud-infrastruktur--devops-automatisierung) (13)
+- [Software-Entwicklung & Web-Plattformen](#software-entwicklung--web-plattformen) (13)
+- [KI-Generierung für Design & Audio/Video](#ki-generierung-für-design--audio-video) (12)
+- [Self-Hosted Anwendungen & Dokumentation](#self-hosted-anwendungen--dokumentation) (12)
+- [Coding-Assistenten & Entwickler-Werkzeuge](#coding-assistenten--entwickler-werkzeuge) (11)
+- [System-Werkzeuge, Ricing & Remote Management](#system-werkzeuge,-ricing--remote-management) (11)
+- [KI-Agenten & Autonome Frameworks](#ki-agenten--autonome-frameworks) (10)
+- [Agenten-Orchestrierung & Laufzeitumgebungen](#agenten-orchestrierung--laufzeitumgebungen) (10)
+- [Spec-Driven Development & Architektur-Modellierung](#spec-driven-development--architektur-modellierung) (10)
+- [Model Context Protocol (MCP) Infrastruktur](#model-context-protocol-(mcp)-infrastruktur) (10)
+- [LLM-Inferenz, RAG & Ausführungs-Engines](#llm-inferenz,-rag--ausführungs-engines) (10)
+- [Anwendungs-KI, Gedächtnis & Interaktion](#anwendungs-ki,-gedächtnis--interaktion) (10)
+- [Cybersecurity, Pentesting & Security Audit](#cybersecurity,-pentesting--security-audit) (10)
+- [Intune & Endpoint Management](#intune--endpoint-management) (10)
+- [Unterhaltung, Medien & Games](#unterhaltung,-medien--games) (10)
+- [Microsoft Entra ID, Active Directory & Identity](#microsoft-entra-id,-active-directory--identity) (9)
+- [macOS System- & Flottenverwaltung](#macos-system---flottenverwaltung) (9)
+- [Workflow-Automatisierung & PaaS-Deployment](#workflow-automatisierung--paas-deployment) (9)
+- [System-Hardening & Governance-Compliance](#system-hardening--governance-compliance) (8)
+- [Hardware, IoT & Embedded Systems](#hardware,-iot--embedded-systems) (8)
+- [Web-Scraping & Datenextraktion](#web-scraping--datenextraktion) (6)
 
 ---
 
-## 📂 Kuratierte Ressourcen-Listen (Awesome Lists)
+## 📂 Agenten-Erweiterungen & Skill-Kataloge
 
-### [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin)
-A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP.
+### [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
+A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 
-**Details:** ⭐ 24,365
+**Details:** ⭐ 242,127
 
-> 🤖 *Liste von Open-Source-Ressourcen und Tools für Systemadministratoren.*
+> 🤖 *Regelsammlung zur Vermeidung typischer Coding-Fehler bei LLMs.*
 
-### [awesome-readme](https://github.com/matiassingers/awesome-readme)
-A curated list of awesome READMEs
+### [ponytail](https://github.com/DietrichGebert/ponytail)
+Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
-**Details:** ⭐ 21,863 `awesome-list`, `awesome`, `list`, `readme`
+**Details:** ⭐ 216,889 `JavaScript` `agent-skills`, `ai-agents`, `claude`, `claude-code`, `claude-code-plugin`
 
-> 🤖 *Sammlung vorbildlich gestalteter README-Dateien.*
+> 🤖 *Skill und Plugin für Coding-Agenten zur Optimierung und Reduzierung von unnötigem Code.*
 
-### [awesome-honeypots](https://github.com/paralax/awesome-honeypots)
-an awesome list of honeypot resources
+### [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
+A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
-**Details:** ⭐ 10,743 `Python` `honeypot`, `awesome-list`, `awesome`, `list`, `honeyd`
+**Details:** ⭐ 81,947 `Python` `claude`, `claude-code`, `agent-skills`, `ai-agents`, `antigravity`
 
-> 🤖 *Sammlung von Honeypot-Software und Sicherheits-Ressourcen.*
+> 🤖 *Kuratierte Übersicht von Skills und Ressourcen für Claude-Workflows.*
 
-### [awesome-electronics](https://github.com/kitspace/awesome-electronics)
-A curated list of awesome resources for Electronic Engineers and hobbyists
+### [marketingskills](https://github.com/coreyhaines31/marketingskills)
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
-**Details:** ⭐ 8,479 `awesome`, `electronics`, `hardware`, `pcb`, `kicad`
+**Details:** ⭐ 67,332 `JavaScript` `claude`, `codex`, `marketing`, `agent-skills`, `ai-agents`
 
-> 🤖 *Sammlung von Ressourcen für Elektronik-Ingenieure und Hardware-Entwickler.*
+> 🤖 *Sammlung von Marketing-, CRO- und SEO-Skills für KI-Agenten.*
 
-### [awesome-infosec](https://github.com/onlurking/awesome-infosec)
- A curated list of awesome infosec courses and training resources.
+### [agent-skills](https://github.com/vercel-labs/agent-skills)
+Vercel's official collection of agent skills
 
-**Details:** ⭐ 5,819 `infosec`, `pentest`, `courses`, `penetration-testing`, `security-professionals`
+**Details:** ⭐ 36,143 `JavaScript`
 
-> 🤖 *Kuratierte Liste von Schulungskursen und Trainings im Bereich Informationssicherheit.*
+> 🤖 *Offizielle Sammlung von Agenten-Skills von Vercel.*
+
+### [beads](https://github.com/gastownhall/beads)
+Beads - A memory upgrade for your coding agent
+
+**Details:** ⭐ 29,736 `Go` `agents`, `claude-code`, `coding`
+
+> 🤖 *Erweiterung des Arbeitsspeichers und Kontexts für Coding-Agenten.*
+
+### [skills](https://github.com/remotion-dev/skills)
+Agent Skills
+
+**Details:** ⭐ 9,837 `TypeScript`
+
+> 🤖 *Werkzeuge und Anweisungen für Agenten zur Unterstützung bei .NET- und C#-Projekten.*
+
+### [skills](https://github.com/remotion-dev/skills)
+Agent Skills
+
+**Details:** ⭐ 9,837 `TypeScript`
+
+> 🤖 *Allgemeines öffentliches Repository für wiederverwendbare Agenten-Skills.*
+
+### [agent-toolkit](https://github.com/softaworks/agent-toolkit)
+A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities across development, documentation, planning, and professional workflows.
+
+**Details:** ⭐ 2,797 `Python` `agent-skills`, `ai`, `automation`, `claude`, `claude-code`
+
+> 🤖 *Kuratierte Sammlung von Skripten und Anweisungen zur Werkzeugerweiterung von KI-Agenten.*
+
+### [opc-skills](https://github.com/ReScienceLab/opc-skills)
+Agent Skills for Solopreneurs
+
+**Details:** ⭐ 1,962 `Python` `agent-skills`, `opc`, `ai-tools`, `claude-code`, `geo`
+
+> 🤖 *Spezialisierte Agent-Skills für Solopreneure, SEO und Produktivität.*
+
+### [Semantic-Anchors](https://github.com/LLM-Coding/Semantic-Anchors)
+A curated catalog of 230+ semantic anchors: well-defined terms like arc42, TDD London School or tracer bullet that activate deep, consistent knowledge in LLMs. Use them in prompts, skills and agent instructions instead of spelling out methods yourself.
+
+**Details:** ⭐ 555 `JavaScript` `agentic-coding`, `ai-agents`, `claude-code`, `llm`, `prompt-engineering`
+
+> 🤖 *Katalog definierter Fachbegriffe zur konsistenten Wissensaktivierung in LLMs.*
+
+### [claude-for-hardware](https://github.com/LilithSemi/claude-for-hardware)
+Claude Code skills for hardware design, validation, and bring-up
+
+**Details:** ⭐ 28 `JavaScript` `claude-skills`
+
+> 🤖 *Spezifische Skills für Claude Code zur Unterstützung von Hardware-Design und -Validierung.*
+
+### [briefing](https://github.com/Getty/briefing)
+Claude Code plugin: pre-load declared skills into a subagent's context at spawn time. Programmatic briefing beats prompt stuffing.
+
+**Details:** ⭐ 4 `ai-agents`, `claude-code`, `claude-code-plugin`, `codex`, `python`
+
+> 🤖 *Plugin zur Vorentladung von Skills in den Kontext von Subagenten.*
+
+## 📂 PowerShell & Windows-Administration
+
+### [PowerShell](https://github.com/PowerShell/PowerShell)
+PowerShell for every system!
+
+**Details:** ⭐ 56,599 `C#` `powershell`, `windows`, `macos`, `linux`, `command-line`
+
+> 🤖 *Quellcode und Skripte des plattformübergreifenden PowerShell-Frameworks.*
+
+### [PowerShell](https://github.com/PowerShell/PowerShell)
+PowerShell for every system!
+
+**Details:** ⭐ 56,599 `C#` `powershell`, `windows`, `macos`, `linux`, `command-line`
+
+> 🤖 *Sammlung von PowerShell-Skripten für Exchange, Azure und On-Premise.*
 
 ### [awesome-powershell](https://github.com/janikvonrotz/awesome-powershell)
 This repository has been moved to https://codeberg.org/janikvonrotz/awesome-powershell. Please visit the new location for the latest updates.
 
-**Details:** ⭐ 5,429 `PowerShell` `powershell`, `windows-powershell`, `powershell-ise`, `powershell-cmdlets`, `awesome`
+**Details:** ⭐ 5,428 `PowerShell` `powershell`, `windows-powershell`, `powershell-ise`, `powershell-cmdlets`, `awesome`
 
-> 🤖 *Sammlung von PowerShell-Modulen, Skripten und Lernressourcen.*
-
-### [awesome-iot](https://github.com/HQarroum/awesome-iot)
-🤖 A curated list of awesome Internet of Things projects and resources.
-
-**Details:** ⭐ 4,588 `awesome-list`, `internet-of-things`, `iot`, `embedded-systems`, `hardware`
-
-> 🤖 *Sammlung von Ressourcen und Projekten zum Internet of Things.*
-
-### [awesome-gpt-store](https://github.com/devisasari/awesome-gpt-store)
-A curated list of awesome GPTs in the GPT Store
-
-**Details:** ⭐ 2,117 `ai`, `awesome`, `awesome-list`, `chatgpt`, `gpt`
-
-> 🤖 *Sammlung nützlicher benutzerdefinierter GPTs aus dem GPT-Store.*
-
-### [KiKit](https://github.com/yaqwsx/KiKit)
-Automation tools for KiCAD
-
-**Details:** ⭐ 2,090 `Python` `kicad`, `pcb`, `automation`, `panelization`
-
-> 🤖 *Automatisierungswerkzeuge für Panelisierung und PCB-Layout in KiCad.*
-
-### [Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio](https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio)
-Microsoft Integration, Azure, Power Platform, Office 365 and much more Stencils Pack it’s a Visio package that contains fully resizable Visio shapes (symbols/icons) that will help you to visually represent On-premise, Cloud or Hybrid Integration and Enterprise architectures scenarios (BizTalk Server, API Management, Logic Apps, Service Bus, Event Hub…), solutions diagrams and features or systems that use Microsoft Azure and related cloud and on-premises technologies in Visio 2016/2013
-
-**Details:** ⭐ 1,532 `PowerShell` `stencils`, `stencils-pack`, `mis-azure`, `support-stencils`, `systems-logo-stencils`
-
-> 🤖 *Sammlung von Visio-Shapes und Icons für Microsoft- und Azure-Architekturdiagramme.*
-
-### [awesome-kicad](https://github.com/joanbono/awesome-kicad)
-A curated list of awesome KiCad plugins and resources
-
-**Details:** ⭐ 674 `Python` `kicad`, `awesome`, `awesome-list`
-
-> 🤖 *Kuratierte Liste von Plugins und Ressourcen für KiCad PCB-Design.*
-
-### [marketplace](https://github.com/AI-Unified-Process/marketplace)
-Keine Beschreibung verfügbar
-
-**Details:** ⭐ 182 `Java`
-
-> 🤖 *Marktplatz-Repository für Erweiterungen.*
-
-### [awesome-pcb-workflow](https://github.com/piyushbag/awesome-pcb-workflow)
-Open-source tools for the complete PCB design workflow: AI-assisted EDA, schematic capture, SPICE simulation, signal integrity, layout automation, DFM & fabrication CI/CD, hardware testing agents. OrCAD & KiCad compatible.
-
-**Details:** ⭐ 22 `Python` `awesome`, `eda`, `electronics`, `hardware`, `kicad`
-
-> 🤖 *Übersicht von Open-Source-Werkzeugen für den PCB-Design-Workflow.*
-
-### [microsoft-365-certification-quick-evaluation](https://github.com/Azure/microsoft-365-certification-quick-evaluation)
-Keine Beschreibung verfügbar
-
-**Details:** ⭐ 15 `TypeScript`
-
-> 🤖 *Evaluierungsressourcen für Microsoft 365 Zertifizierungen.*
-
-### [awesome-selfhosted](https://github.com/binwiederhier/awesome-selfhosted)
-A list of Free Software network services and web applications which can be hosted on your own servers
-
-**Details:** ⭐ 12
-
-> 🤖 *Übersicht über webbasierte Software-Dienste für das Eigenhosting.*
-
-## 📂 PowerShell-Administration & Windows-Tools
-
-### [PowerShell](https://github.com/PowerShell/PowerShell)
-PowerShell for every system!
-
-**Details:** ⭐ 56,593 `C#` `powershell`, `windows`, `macos`, `linux`, `command-line`
-
-> 🤖 *Quellcode des plattformübergreifenden PowerShell-Shell-Frameworks.*
-
-### [PowerShell](https://github.com/PowerShell/PowerShell)
-PowerShell for every system!
-
-**Details:** ⭐ 56,593 `C#` `powershell`, `windows`, `macos`, `linux`, `command-line`
-
-> 🤖 *Sammlung von PowerShell-Skripten für IT-Administration (AD, Exchange, Azure).*
+> 🤖 *Kuratierte Liste von PowerShell-Ressourcen und -Modulen.*
 
 ### [powershell-scripts](https://github.com/admindroid-community/powershell-scripts)
 Office 365 Reporting PowerShell Scripts
 
 **Details:** ⭐ 2,052 `PowerShell`
 
-> 🤖 *PowerShell-Berichtsskripte für Office 365 Mandanten.*
+> 🤖 *Skripte für Berichterstellung und Administration in Office 365.*
 
 ### [ModuleBuilder](https://github.com/PoshCode/ModuleBuilder)
 A PowerShell Module to help scripters write, version, sign, package, and publish.
 
 **Details:** ⭐ 523 `PowerShell`
 
-> 🤖 *Build-Tool zum Erstellen, Signieren und Paketieren von PowerShell-Modulen.*
+> 🤖 *Tool zum Erstellen, Versionieren und Veröffentlichen von PowerShell-Modulen.*
 
 ### [LazyWinAdmin_GUI](https://github.com/lazywinadmin/LazyWinAdmin_GUI)
 PowerShell Script that generates a GUI/WinForms loaded with tons of functions
 
 **Details:** ⭐ 516 `PowerShell` `winforms`, `powershell`, `gui`, `ps1`, `lazywinadmin`
 
-> 🤖 *GUI-Skript mit administrativen Hilfsfunktionen für Windows-Admins.*
-
-### [Public-AD-Scripts](https://github.com/zjorz/Public-AD-Scripts)
-AD Scripts
-
-**Details:** ⭐ 495 `PowerShell`
-
-> 🤖 *Skriptsammlung für Active Directory Administrationsaufgaben.*
-
-### [PowerShell-Docker](https://github.com/PowerShell/PowerShell-Docker)
-Repository for building PowerShell Docker images
-
-**Details:** ⭐ 448 `Dockerfile` `hacktoberfest`
-
-> 🤖 *Dockerfiles zum Erstellen von PowerShell-Container-Images.*
+> 🤖 *Skriptbasierte Benutzeroberfläche für administrative Windows-Aufgaben.*
 
 ### [RunAsUser](https://github.com/KelvinTegelaar/RunAsUser)
 a PowerShell module that allows you to impersonate the currently logged on user, while running PowerShell.exe as system.
 
 **Details:** ⭐ 444 `PowerShell`
 
-> 🤖 *PowerShell-Modul zur Ausführung von Befehlen im Kontext des angemeldeten Benutzers.*
+> 🤖 *Modul zur Ausführung von Befehlen im Kontext des angemeldeten Benutzers.*
 
 ### [PoShKeePass](https://github.com/PSKeePass/PoShKeePass)
 PowerShell module for KeePass
 
 **Details:** ⭐ 255 `PowerShell` `keepass`, `powershell`, `changelog-poshkeepass`, `pskeepass`, `poshkeepass`
 
-> 🤖 *PowerShell-Schnittstelle für den Zugriff auf KeePass-Passwort-Datenbanken.*
+> 🤖 *PowerShell-Schnittstelle zur Automatisierung von KeePass-Passwortspeichern.*
+
+### [Powershell_CICD_repository](https://github.com/ztrhgf/Powershell_CICD_repository)
+This tool greatly simplifies Windows administrator life by automating the whole scripting content lifecycle. So the boring stuff like backuping, syntax checking, code formatting, content distribution or deletion will be automated and only thing left will be the code writing :)
+
+**Details:** ⭐ 179 `PowerShell` `powershell`, `git-hooks`, `cicd`, `automation`, `active-directory`
+
+> 🤖 *Framework für CI/CD-Pipelines von PowerShell-Skripten.*
 
 ### [PSGist](https://github.com/dotps1/PSGist)
 A PowerShell module to work with GitHub Gists.
@@ -215,1192 +201,514 @@ A PowerShell module to work with GitHub Gists.
 
 > 🤖 *PowerShell-Modul zur Verwaltung von GitHub Gists.*
 
-### [About_my_device](https://github.com/damienvanrobaeys/About_my_device)
-About my device: A systray tool for that displays device information and run action like send logs or sync device
-
-**Details:** ⭐ 39 `PowerShell`
-
-> 🤖 *System-Tray-Tool zur Anzeige von Gerätewerten und Ausführung von Aktionen.*
-
 ### [Mostly-Compliant-Endpoint](https://github.com/MostlyCompliantEndpoint/Mostly-Compliant-Endpoint)
 Contains useful tools, powershell scripts and other projects that are released for admins.
 
 **Details:** ⭐ 28 `C#`
 
-> 🤖 *Nützliche PowerShell-Werkzeuge und Admin-Skripte für Endgeräte.*
+> 🤖 *Skriptsammlung für die administrative Betreuung von Endpunkten.*
 
 ### [PowerShellFAQ](https://github.com/PoshCode/PowerShellFAQ)
 A collection of frequently asked questions (and answers)
 
 **Details:** ⭐ 17
 
-> 🤖 *Häufig gestellte Fragen und Skriptbeispiele für PowerShell.*
+> 🤖 *Antwortsammlung zu häufigen Fragen rund um PowerShell.*
 
 ### [CoinMarketCap](https://github.com/lazywinadmin/CoinMarketCap)
 CoinMarketCap is an MIT licensed PowerShell module providing an easy to use wrapper around the coinmarketcap API.
 
 **Details:** ⭐ 14 `PowerShell` `coinmarketcap`, `bitcoin`, `cryptocurrencies`, `powershell`
 
-> 🤖 *PowerShell-Wrapper für die CoinMarketCap-API.*
+> 🤖 *PowerShell-Wrapper zur Abfrage der CoinMarketCap API.*
 
-## 📂 KI-Agenten & Autonome Frameworks
-
-### [openclaw](https://github.com/openclaw/openclaw)
-The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
-
-**Details:** ⭐ 396,432 `TypeScript` `ai`, `assistant`, `own-your-data`, `personal`, `crustacean`
-
-> 🤖 *Plattformübergreifender autonomer KI-Assistent für System- und Task-Automatisierung.*
-
-### [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
-DeepSeek Harness: Everything is a Plugin.
-
-**Details:** ⭐ 297,411 `TypeScript` `cordis`, `dsh`, `dsh-plugin`, `ai-agents`
-
-> 🤖 *Plugin-basiertes Framework für die Ausführung von KI-Agenten.*
-
-### [hermes-agent](https://github.com/NousResearch/hermes-agent)
-The agent that grows with you
-
-**Details:** ⭐ 274,388 `Python` `ai`, `ai-agent`, `ai-agents`, `llm`, `anthropic`
-
-> 🤖 *Autonomer KI-Agent für allgemeine Aufgaben und Dialoge.*
-
-### [claw-code](https://github.com/ultraworkers/claw-code)
-An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
-
-**Details:** ⭐ 194,306 `Rust`
-
-> 🤖 *Von Agenten verwaltetes System zur autonomen Code-Erstellung und -Pflege.*
-
-### [agency-agents](https://github.com/msitarzewski/agency-agents)
-A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
-
-**Details:** ⭐ 176,874 `Shell`
-
-> 🤖 *Sammlung spezialisierter KI-Agenten für agentische Workflows.*
-
-### [goose](https://github.com/aaif-goose/goose)
-an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-
-**Details:** ⭐ 57,877 `Rust` `mcp`, `acp`, `ai`, `ai-agents`
-
-> 🤖 *Open-Source-KI-Agent zur Ausführung, Bearbeitung und zum Testen von Code.*
-
-### [gpt-researcher](https://github.com/assafelovic/gpt-researcher)
-An autonomous agent that conducts deep research on any data using any LLM providers
-
-**Details:** ⭐ 31,242 `Python` `ai`, `python`, `agent`, `automation`, `research`
-
-> 🤖 *Autonomer Agent für vertiefte Recherchen und Informationsbeschaffung.*
-
-### [happy](https://github.com/slopus/happy)
-Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
-
-**Details:** ⭐ 25,125 `Swift` `claude-code`, `claude-desktop`, `codex`, `codex-cli`, `hacktoberfest`
-
-> 🤖 *Orchestrierung verschiedener KI-Agenten und Modelle in einer Anwendung.*
-
-### [Aperant](https://github.com/AndyMik90/Aperant)
-Autonomous multi-session AI coding
-
-**Details:** ⭐ 14,634 `TypeScript`
-
-> 🤖 *System für autonome, mehrsitzungsfähige KI-Programmentwicklung.*
-
-### [oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim)
-Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
-
-**Details:** ⭐ 10,605 `TypeScript` `opencode`
-
-> 🤖 *Lean Multi-Agenten-Suite zur automatischen Aufgabendelegierung.*
-
-### [awesome-agentic-patterns](https://github.com/nibzard/awesome-agentic-patterns)
-A curated catalogue of awesome agentic AI patterns
-
-**Details:** ⭐ 5,129 `HTML`
-
-> 🤖 *Sammlung von Entwurfsmustern für agentische KI-Systeme.*
-
-### [flock](https://github.com/whiteducksoftware/flock)
-🐤🐧 A declarative and highly modular Blackboard Multi Agent System  🐓 🦆
-
-**Details:** ⭐ 130 `Python` `agent`, `agents`, `ai`, `artificial-intelligence`, `llm`
-
-> 🤖 *Deklaratives Multi-Agenten-System auf Blackboard-Basis.*
-
-### [arc42agentic](https://github.com/matthiasnissen/arc42agentic)
-Repository zu agentischen Workflows von arc42 Architekturdokumentation, insbesondere Review
-
-**Details:** ⭐ 60 `Python` `agent-orchestration`, `agents`, `arc42`, `architecture`, `review`
-
-> 🤖 *Agentische Workflows zur automatisierten Prüfung von Software-Architekturen.*
-
-## 📂 Agenten-Erweiterungen & Skill-Bibliotheken
-
-### [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
-A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
-
-**Details:** ⭐ 241,969
-
-> 🤖 *Verhaltensregeln und Instruktionen zur Optimierung von LLM-Coding-Agenten.*
-
-### [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
-A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
-
-**Details:** ⭐ 81,884 `Python` `claude`, `claude-code`, `agent-skills`, `ai-agents`, `antigravity`
-
-> 🤖 *Kuratierte Liste von Erweiterungs-Skills für Claude-Workflows.*
-
-### [obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
-Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-
-**Details:** ⭐ 59,294 `Shell` `claude`, `codex`, `obsidian`, `skills`, `cli`
-
-> 🤖 *Skills zur Integration von Obsidian und Markdown-Formaten in Agenten.*
-
-### [agent-skills](https://github.com/vercel-labs/agent-skills)
-Vercel's official collection of agent skills
-
-**Details:** ⭐ 36,108 `JavaScript`
-
-> 🤖 *Offizielle Agenten-Skills-Sammlung von Vercel.*
-
-### [icm-architect](https://github.com/RinDig/icm-architect)
-Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-
-**Details:** ⭐ 13,513 `Python`
-
-> 🤖 *Agenten-Skill zum Designen von Ordnerstrukturen als Architektur.*
-
-### [visual-explainer](https://github.com/nicobailon/visual-explainer)
-Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
-
-**Details:** ⭐ 11,830 `JavaScript`
-
-> 🤖 *Skill zur Erstellung visueller HTML-Erklärungen und Präsentationen.*
-
-### [skills](https://github.com/remotion-dev/skills)
-Agent Skills
-
-**Details:** ⭐ 9,777 `TypeScript`
-
-> 🤖 *Sammlung von Skills zur Erweiterung von AI-Coding-Agenten für .NET und C#.*
-
-### [skills](https://github.com/remotion-dev/skills)
-Agent Skills
-
-**Details:** ⭐ 9,777 `TypeScript`
-
-> 🤖 *Zentrale öffentliche Bibliothek für Agenten-Skills.*
-
-### [skills](https://github.com/remotion-dev/skills)
-Agent Skills
-
-**Details:** ⭐ 9,777 `TypeScript`
-
-> 🤖 *Allgemeines Repository für Agenten-Skills.*
-
-### [agent-toolkit](https://github.com/softaworks/agent-toolkit)
-A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities across development, documentation, planning, and professional workflows.
-
-**Details:** ⭐ 2,795 `Python` `agent-skills`, `ai`, `automation`, `claude`, `claude-code`
-
-> 🤖 *Kuratierte Methodensammlung zur Befehlserweiterung von Entwickler-Agenten.*
-
-### [opc-skills](https://github.com/ReScienceLab/opc-skills)
-Agent Skills for Solopreneurs
-
-**Details:** ⭐ 1,962 `Python` `agent-skills`, `opc`, `ai-tools`, `claude-code`, `geo`
-
-> 🤖 *Agenten-Erweiterungen für Solopreneure, SEO und Marketing.*
-
-### [claude-for-hardware](https://github.com/LilithSemi/claude-for-hardware)
-Claude Code skills for hardware design, validation, and bring-up
-
-**Details:** ⭐ 28 `JavaScript` `claude-skills`
-
-> 🤖 *Claude Code-Erweiterungen für Hardware-Design und -Validierung.*
-
-### [shortcut-agent-skill](https://github.com/owgit/shortcut-agent-skill)
-Generate Apple Shortcuts from natural language using Claude Code. Describe any automation and get a signed .shortcut file for iPhone, iPad & Mac. 427+ supported actions.
-
-**Details:** ⭐ 20 `Python` `ai-automation`, `apple-shortcuts`, `claude-code`, `claude-code-skill`, `ios-automation`
-
-> 🤖 *Agenten-Skill zur Generierung von Apple Shortcuts aus natürlicher Sprache.*
-
-## 📂 Entwickler-Assistenten & Terminal-Tools
-
-### [ponytail](https://github.com/DietrichGebert/ponytail)
-Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-
-**Details:** ⭐ 216,268 `JavaScript` `agent-skills`, `ai-agents`, `claude`, `claude-code`, `claude-code-plugin`
-
-> 🤖 *Optimierungs-Plugin für Coding-Agenten zur Vermeidung unnötigen Codes.*
-
-### [claude-code](https://github.com/anthropics/claude-code)
-Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-
-**Details:** ⭐ 159,684 `TypeScript`
-
-> 🤖 *Terminal-basiertes Coding-Werkzeug zur Ausführung von Entwicklungsaufgaben.*
-
-### [pi](https://github.com/earendil-works/pi)
-AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-
-**Details:** ⭐ 127,729 `TypeScript`
-
-> 🤖 *Developer-Toolkit mit KI-API, TUI und CLI für Programmieraufgaben.*
-
-### [claude-code-router](https://github.com/musistudio/claude-code-router)
-One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.
-
-**Details:** ⭐ 38,641 `TypeScript`
-
-> 🤖 *Lokale Steuerungsebene zum Routen und Orchestrieren von Agenten-Modellen.*
-
-### [beads](https://github.com/gastownhall/beads)
-Beads - A memory upgrade for your coding agent
-
-**Details:** ⭐ 29,721 `Go` `agents`, `claude-code`, `coding`
-
-> 🤖 *Speichererweiterung für Programmier-Agenten.*
-
-### [kilocode](https://github.com/Kilo-Org/kilocode)
-Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
-
-**Details:** ⭐ 28,341 `TypeScript` `ai-coding`, `vscode`, `vscode-extension`, `ai-developer-tools`, `chatgpt`
-
-> 🤖 *Agentische Entwicklungsplattform und IDE-Erweiterung für Programmierer.*
-
-### [Roo-Code](https://github.com/RooCodeInc/Roo-Code)
-Roo Code gives you a whole dev team of AI agents in your code editor.
-
-**Details:** ⭐ 24,217 `TypeScript`
-
-> 🤖 *IDE-Erweiterung für KI-gestützte Multi-Agenten-Entwicklung im Code-Editor.*
-
-### [opcode](https://github.com/winfunc/opcode)
-A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.
-
-**Details:** ⭐ 22,500 `TypeScript` `anthropic`, `anthropic-claude`, `claude`, `claude-4`, `claude-4-sonnet`
-
-> 🤖 *GUI-Anwendung zur Steuerung und Verwaltung interaktiver Claude-Code-Sitzungen.*
-
-### [claude-code-action](https://github.com/anthropics/claude-code-action)
-Keine Beschreibung verfügbar
-
-**Details:** ⭐ 10,382 `TypeScript`
-
-> 🤖 *GitHub Action zur Ausführung von Claude-Code-Pipelines.*
-
-### [Lynkr](https://github.com/Fast-Editor/Lynkr)
-Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.
-
-**Details:** ⭐ 648 `JavaScript` `claude`, `claudecode`, `databricks`, `agents`, `ai`
-
-> 🤖 *HTTP-Proxy und CLI-Tool zur effizienteren Interaktion mit Claude Code.*
-
-### [ade](https://github.com/codemcp/ade)
-Agentic development environment
-
-**Details:** ⭐ 6 `TypeScript`
-
-> 🤖 *Agentische Entwicklungsumgebung (Agentic Development Environment).*
-
-### [briefing](https://github.com/Getty/briefing)
-Claude Code plugin: pre-load declared skills into a subagent's context at spawn time. Programmatic briefing beats prompt stuffing.
-
-**Details:** ⭐ 4 `ai-agents`, `claude-code`, `claude-code-plugin`, `codex`, `python`
-
-> 🤖 *Plugin zum gezielten Laden von Skills in Subagenten-Kontexte.*
-
-### [claude-dashboard](https://github.com/PeterHueer/claude-dashboard)
-A local web dashboard for Claude Code to manage skills, MCP servers, plugins, agents and custom slash commands — all in one place. Start with /dashboard inside Claude Code.
-
-**Details:** ⭐ 3 `JavaScript`
-
-> 🤖 *Lokales Web-Dashboard zur Verwaltung von Claude-Skills, MCP und Plugins.*
-
-## 📂 MCP-Protokoll & Server-Integrationen
-
-### [servers](https://github.com/modelcontextprotocol/servers)
-Model Context Protocol Reference Servers
-
-**Details:** ⭐ 93,009 `TypeScript`
-
-> 🤖 *Referenz-Server-Implementierungen für das Model Context Protocol.*
-
-### [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)
-MCP server to provide Figma layout information to AI coding agents like Cursor
-
-**Details:** ⭐ 16,460 `TypeScript` `ai`, `cursor`, `figma`, `mcp`, `typescript`
-
-> 🤖 *MCP-Server zur Bereitstellung von Figma-Layoutdaten an Coding-Agenten.*
-
-### [spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp)
-A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.
-
-**Details:** ⭐ 4,304 `TypeScript`
-
-> 🤖 *MCP-Server für spezifikationsgesteuerte Entwicklungsworkflows.*
-
-### [mcpfs](https://github.com/openai/mcpfs)
-MCP Filesystem Tools
-
-**Details:** ⭐ 4,096 `Rust`
-
-> 🤖 *Dateisystem-Tools auf Basis des Model Context Protocols.*
-
-### [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp)
-The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents.
-
-**Details:** ⭐ 2,118 `TypeScript`
-
-> 🤖 *MCP-Server-Integration für Azure DevOps Services.*
-
-### [azure-skills](https://github.com/microsoft/azure-skills)
-Official agent plugin providing skills and MCP server configurations for Azure scenarios.
-
-**Details:** ⭐ 1,720 `JavaScript` `agent-skills`
-
-> 🤖 *Agenten-Plugin und MCP-Server-Konfigurationen für Azure.*
-
-### [mcpc](https://github.com/apify/mcpc)
-The most compatible MCP CLI client. Supports: Tools, Resources, Prompts, Completions, Tasks, Skills, stdio and streamable HTTP, MCP versions 2024-10-07 through 2026-07-28, persistent sessions, OAuth 2.1 with DCR, CIMD, client credentials, and ID-JAG, OS keychain, --json for code mode, grep for tool discovery, proxy for AI sandboxes, x402, and more.
-
-**Details:** ⭐ 1,143 `TypeScript` `cli`, `mcp`, `mcp-client`, `shell`, `ai-agents`
-
-> 🤖 *Kommandozeilen-Client für Model Context Protocol (MCP) Server.*
-
-### [mcp-mermaid](https://github.com/hustcc/mcp-mermaid)
-❤️ Generate mermaid diagram and chart with AI MCP dynamically.
-
-**Details:** ⭐ 657 `TypeScript` `mcp`, `mcp-server`, `mermaid`, `mermaidjs`
-
-> 🤖 *MCP-Server zur dynamischen Erstellung von Mermaid-Diagrammen.*
-
-### [mcp-server-solidworks](https://github.com/eyfel/mcp-server-solidworks)
- This MCP server integrates with SolidWorks API and structuring it into Claude-compatible context streams.
-
-**Details:** ⭐ 550 `Python`
-
-> 🤖 *MCP-Server zur Anbindung der SolidWorks-CAD-API an KI-Kontexte.*
-
-### [kicktipp-mcp](https://github.com/Cloudy261/kicktipp-mcp)
-MCP Server so your trusted LLM can access your Kicktipp and submit tips.
-
-**Details:** ⭐ 3 `Python`
-
-> 🤖 *MCP-Server für den Zugriff von Sprachmodellen auf Kicktipp.*
-
-### [linkedin-mcp-server](https://github.com/Jing-yilin/linkedin-mcp-server)
-Keine Beschreibung verfügbar
-
-**Details:** ⭐ 2 `TypeScript`
-
-> 🤖 *MCP-Server zur Anbindung von LinkedIn-Diensten.*
-
-### [churchtools-mcp](https://github.com/integrenns-ae/churchtools-mcp)
-MCP server for the ChurchTools API — runs locally via npx (stdio) or as a Streamable HTTP service. Fork of samuelspagl/ct-mcp adding stdio/npx.
-
-**Details:** ⭐ 1 `TypeScript` `church-management`, `churchtools`, `claude`, `mcp`, `model-context-protocol`
-
-> 🤖 *MCP-Server zur Anbindung der ChurchTools-API an LLMs.*
-
-## 📂 Workflow-Automatisierung & Cloud-Deployment
-
-### [n8n](https://github.com/n8n-io/n8n)
-Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-
-**Details:** ⭐ 214,634 `TypeScript` `automation`, `ipaas`, `n8n`, `workflow`, `typescript`
-
-> 🤖 *Plattform zur visuellen Workflow-Automatisierung mit KI-Integrationen.*
+## 📂 Cloud-Infrastruktur & DevOps-Automatisierung
 
 ### [ansible](https://github.com/ansible/ansible)
 Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.
 
-**Details:** ⭐ 71,829 `Python` `python`, `ansible`
+**Details:** ⭐ 71,855 `Python` `python`, `ansible`
 
-> 🤖 *IT-Automatisierungs-Engine für Konfigurationsmanagement und Deployments.*
-
-### [coolify](https://github.com/coollabsio/coolify)
-An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
-
-**Details:** ⭐ 68,456 `PHP` `nodejs`, `mysql`, `php`, `docker`, `self-hosting`
-
-> 🤖 *Self-Hosted PaaS-Alternative zur Bereitstellung von Anwendungen und Datenbanken.*
-
-### [vercel](https://github.com/vercel/vercel)
-Develop. Preview. Ship.
-
-**Details:** ⭐ 16,784 `TypeScript` `cli`, `command`, `vercel`, `cloud`, `hosting`
-
-> 🤖 *CLI und Werkzeuge zur Bereitstellung von Webanwendungen auf Vercel.*
+> 🤖 *Plattform zur IT-Automatisierung, Konfigurationsverwaltung und Bereitstellung.*
 
 ### [ansible-examples](https://github.com/ansible/ansible-examples)
 A few starter examples of ansible playbooks, to show features and how they work together.  See http://galaxy.ansible.com for example roles from the Ansible community for deploying many popular applications.
 
-**Details:** ⭐ 12,061 `Shell`
+**Details:** ⭐ 12,062 `Shell`
 
-> 🤖 *Beispiel-Playbooks zur Erlernung von Ansible-Automatisierungen.*
+> 🤖 *Beispielsammlungen für Ansible Playbooks und Rollen.*
 
-### [rundeck](https://github.com/rundeck/rundeck)
-Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts
+### [azure-skills](https://github.com/microsoft/azure-skills)
+Official agent plugin providing skills and MCP server configurations for Azure scenarios.
 
-**Details:** ⭐ 6,399 `Groovy` `rundeck`, `devops`, `deployment`, `scheduler`, `automation`
+**Details:** ⭐ 1,721 `JavaScript` `agent-skills`
 
-> 🤖 *Plattform für Runbook-Automatisierung und Self-Service Operations.*
+> 🤖 *Offizielle Agenten-Skills für Azure-Verwaltungsszenarien.*
 
-### [poltergeist](https://github.com/steipete/poltergeist)
-The ghost that keeps your builds fresh - Universal hot reload, file watcher and build automation for any language.
+### [Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio](https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio)
+Microsoft Integration, Azure, Power Platform, Office 365 and much more Stencils Pack it’s a Visio package that contains fully resizable Visio shapes (symbols/icons) that will help you to visually represent On-premise, Cloud or Hybrid Integration and Enterprise architectures scenarios (BizTalk Server, API Management, Logic Apps, Service Bus, Event Hub…), solutions diagrams and features or systems that use Microsoft Azure and related cloud and on-premises technologies in Visio 2016/2013
 
-**Details:** ⭐ 451 `TypeScript` `automation`, `build`, `filewatcher`
+**Details:** ⭐ 1,532 `PowerShell` `stencils`, `stencils-pack`, `mis-azure`, `support-stencils`, `systems-logo-stencils`
 
-> 🤖 *Build-Automatisierung und Hot-Reload-File-Watcher.*
+> 🤖 *Visio-Schablonen für Azure-, M365- und Enterprise-Architekturpläne.*
 
-### [Powershell_CICD_repository](https://github.com/ztrhgf/Powershell_CICD_repository)
-This tool greatly simplifies Windows administrator life by automating the whole scripting content lifecycle. So the boring stuff like backuping, syntax checking, code formatting, content distribution or deletion will be automated and only thing left will be the code writing :)
+### [falconpy](https://github.com/CrowdStrike/falconpy)
+The CrowdStrike Falcon SDK for Python
 
-**Details:** ⭐ 180 `PowerShell` `powershell`, `git-hooks`, `cicd`, `automation`, `active-directory`
+**Details:** ⭐ 523 `Python` `crowdstrike`, `oauth2`, `falconpy`, `python3`, `python38`
 
-> 🤖 *CI/CD-Framework für die automatisierte Validierung und Verteilung von Skripten.*
+> 🤖 *Python SDK zur Automatisierung der CrowdStrike Falcon Plattform.*
 
-### [Deployment-Plans](https://github.com/AzureAD/Deployment-Plans)
-Step by step guidance to deploy Azure Active Directory capabilities such as Conditional Access, Multi Factor Authentication, Self Service Password, and more. 
+### [psfalcon](https://github.com/CrowdStrike/psfalcon)
+PowerShell for CrowdStrike's OAuth2 APIs
 
-**Details:** ⭐ 179 `PowerShell`
+**Details:** ⭐ 497 `PowerShell` `crowdstrike`, `falcon`, `oauth2-client`, `powershell`, `powershell-module`
 
-> 🤖 *Leitfäden und Skripte zur schrittweisen Aktivierung von Azure-Diensten.*
-
-### [zero](https://github.com/shipzero/zero)
-Deploy containers to your own server with one command. Automatic TLS, zero-downtime, no config.
-
-**Details:** ⭐ 97 `TypeScript` `deploy`, `deployment`, `docker`, `flyio`, `heroku`
-
-> 🤖 *CLI-Tool zur automatischen Container-Bereitstellung auf eigenen Servern.*
-
-### [n8n-crypto-workflows](https://github.com/bicced/n8n-crypto-workflows)
-n8n crypto/web3 workflow templates: Solana, Ethereum, Binance Smart Chain, Base, EVM, DeFi, bots, alerts
-
-**Details:** ⭐ 38 `automation`, `crypto`, `defi`, `ethereum`, `evm`
-
-> 🤖 *Vorlagen für Web3- und Krypto-Automatisierungsworkflows in n8n.*
-
-### [DevOps_Pipelines](https://github.com/ztrhgf/DevOps_Pipelines)
-Keine Beschreibung verfügbar
-
-**Details:** ⭐ 13
-
-> 🤖 *Sammlung von DevOps-Pipeline-Konfigurationen.*
-
-## 📂 LLM-Inferenz & Modell-Laufzeitumgebungen
-
-### [caveman](https://github.com/JuliusBrussee/caveman)
-why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
-
-**Details:** ⭐ 127,556 `Go` `ai`, `anthropic`, `caveman`, `claude`, `claude-code`
-
-> 🤖 *Token-Reduktions-Proxy zur Einsparung von Kontext-Kosten bei LLMs.*
-
-### [colibri](https://github.com/JustVugg/colibri)
-A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
-
-**Details:** ⭐ 57,160 `C`
-
-> 🤖 *Hierarchische Inferenz-Engine für Mixture-of-Experts-Modelle.*
-
-### [airllm](https://github.com/lyogavin/airllm)
-AirLLM 2.8T LLM inference with single 4GB GPU
-
-**Details:** ⭐ 44,474 `Jupyter Notebook` `chinese-nlp`, `finetune`, `generative-ai`, `instruct-gpt`, `instruction-set`
-
-> 🤖 *Inferenz-Engine für riesige Sprachmodelle auf Hardware mit geringem VRAM.*
-
-### [llmfit](https://github.com/AlexsJones/llmfit)
-Hundreds of models & providers. One command to find what runs on your hardware.
-
-**Details:** ⭐ 41,600 `Rust` `llm`, `skill`, `localai`, `gguf`, `mlx`
-
-> 🤖 *CLI-Tool zur Bestimmung passender lokaler LLMs basierend auf der Hardware.*
-
-### [flux](https://github.com/black-forest-labs/flux)
-Official inference repo for FLUX.1 models
-
-**Details:** ⭐ 26,112 `Python`
-
-> 🤖 *Offizielle Inferenz-Bibliothek für FLUX.1 Bildgenerierungsmodelle.*
-
-### [toon](https://github.com/toon-format/toon)
-🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.
-
-**Details:** ⭐ 25,735 `TypeScript` `data-format`, `llm`, `serialization`, `tokenization`
-
-> 🤖 *Kompaktes Serialisierungsformat zur token-sparenden Übertragung von JSON-Daten an LLMs.*
-
-### [mesh-llm](https://github.com/Mesh-LLM/mesh-llm)
-Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.
-
-**Details:** ⭐ 4,380 `Rust` `agents`, `ai`, `decentralized`, `distributed`, `llm`
-
-> 🤖 *Verteilte Inferenz-Plattform zur gemeinsamen Nutzung von Rechenleistung.*
-
-### [flux2](https://github.com/black-forest-labs/flux2)
-Official inference repo for FLUX.2 models
-
-**Details:** ⭐ 2,946 `Python`
-
-> 🤖 *Inferenz-Repository für FLUX.2 Modelle.*
-
-### [TensorFold](https://github.com/ashhart/TensorFold)
-LLM Inference Engine for Metal, CUDA and Vulkan.
-
-**Details:** ⭐ 2,791 `Zig` `ai`, `ai-tools`, `llm`, `llm-inference`, `llm-tools`
-
-> 🤖 *Inferenz-Engine für Metal, CUDA und Vulkan.*
-
-### [vllm-turboquant](https://github.com/mitkox/vllm-turboquant)
-vLLM TurboQuant
-
-**Details:** ⭐ 617 `Python`
-
-> 🤖 *Optimierte Quantisierungs- und Inferenz-Komponente für LLMs.*
-
-### [toktoken](https://github.com/mauriziofonte/toktoken)
-TokToken is a fast, single-binary C codebase indexer for AI coding agents. Powered by universal-ctags and SQLite FTS5, it provides precise symbol search, dependency tracking, and an MCP server. TokToken reduces LLM context token usage by 88-99% by retrieving exact code symbols instead of reading entire files. Zero runtime dependencies.
-
-**Details:** ⭐ 61 `C`
-
-> 🤖 *C-basierter Indexer zur Reduktion von Kontext-Tokens bei Code-Abfragen.*
-
-## 📂 Netzwerk, Storage & Server-Dienste
-
-### [rclone](https://github.com/rclone/rclone)
-"rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files
-
-**Details:** ⭐ 61,790 `Go` `golang`, `go`, `cloud-storage`, `s3`, `openstack-swift`
-
-> 🤖 *Kommandozeilen-Tool zur Synchronisation von Daten mit verschiedenen Cloud-Speichern.*
-
-### [mRemoteNG](https://github.com/mRemoteNG/mRemoteNG)
-mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager.
-
-**Details:** ⭐ 11,276 `C#` `mremoteng`, `rdp`, `ssh`, `remote-desktop`, `remote-access`
-
-> 🤖 *Multi-Protokoll-Remote-Verbindungsmanager für RDP, SSH und VNC.*
-
-### [cabot](https://github.com/arachnys/cabot)
-Self-hosted, easily-deployable monitoring and alerts service - like a lightweight PagerDuty
-
-**Details:** ⭐ 5,666 `JavaScript` `django`, `python`, `graphite`, `monitoring`, `devops`
-
-> 🤖 *Self-Hosted Überwachungs- und Alarmierungsdienst für Server.*
-
-### [klogg](https://github.com/variar/klogg)
-Really fast log explorer based on glogg project
-
-**Details:** ⭐ 3,591 `C++` `logs`, `windows`, `linux`, `macos`, `cross-platform`
-
-> 🤖 *Schnelles Programm zum Öffnen und Durchsuchen großer Log-Dateien.*
-
-### [openssh-portable](https://github.com/PowerShell/openssh-portable)
-Portable OpenSSH, all Win32-OpenSSH releases and wiki are managed at https://github.com/powershell/Win32-OpenSSH
-
-**Details:** ⭐ 2,095 `C` `openssh`, `openssh-server`, `windows`, `win32`
-
-> 🤖 *Portable OpenSSH-Implementierung für Windows und andere Systeme.*
-
-### [Rackula](https://github.com/RackulaLives/Rackula)
-rack layout designer
-
-**Details:** ⭐ 1,845 `TypeScript` `drag-and-drop`, `homelab`, `rack`, `self-host`, `server-rack`
-
-> 🤖 *Visualisierungswerkzeug für Server-Rack-Layouts und Kapazitätsplanung.*
-
-### [cryptgeon](https://github.com/cupcakearmy/cryptgeon)
-cryptgeon is a secure, open source note / file sharing service inspired by PrivNote written in rust & svelte.
-
-**Details:** ⭐ 1,594 `Svelte` `private-notes`, `privnote`, `secure-notes`, `note-sharing`, `file-sharing`
-
-> 🤖 *Sicherer, verschlüsselter Dienst zum Teilen von Notizen und Dateien.*
-
-### [PondEyes](https://github.com/davidkarnowski/PondEyes)
-PondEyes is a Python app for Mac/Linux that visualizes mm-wave human motion sensor data in real time. It uses PyGame and SVG room maps to track up to 3 targets via UART or MQTT. Features include CSV logging, playback, motion smoothing, speed-color mapping, and distance-based audio alerts.
-
-**Details:** ⭐ 313 `Python`
-
-> 🤖 *Echtzeit-Visualisierung von Radarsensordaten über UART/MQTT.*
-
-### [BIS-F](https://github.com/EUCweb/BIS-F)
-Base Image Script Framework (BIS-F)
-
-**Details:** ⭐ 105 `PowerShell`
-
-> 🤖 *Framework zur Optimierung von Base Images in virtuellen Umgebungen.*
-
-### [LocalPorts](https://github.com/onderk-motion/LocalPorts)
-Keine Beschreibung verfügbar
-
-**Details:** ⭐ 99 `Swift`
-
-> 🤖 *Utility-Tool zur Überwachung lokaler Netzwerkports.*
-
-### [Citrix](https://github.com/Deyda/Citrix)
-Focused on automation, optimization, and troubleshooting for Citrix environments — including Virtual Apps and Desktops, NetScaler, WEM, and FSLogix. Contains scripts and tools used in enterprise-scale deployments and field-tested consulting projects.
-
-**Details:** ⭐ 8 `PowerShell`
-
-> 🤖 *Skripte zur Automatisierung und Optimierung von Citrix-Umgebungen.*
-
-## 📂 Design-Generierung & Visuelle Medien
-
-### [excalidraw](https://github.com/excalidraw/excalidraw)
-Virtual whiteboard for sketching hand-drawn like diagrams
-
-**Details:** ⭐ 137,670 `TypeScript` `productivity`, `collaboration`, `diagrams`, `drawing`, `whiteboard`
-
-> 🤖 *Virtuelles Whiteboard-Tool für handgezeichnete Diagramme.*
-
-### [open-design](https://github.com/nexu-io/open-design)
-The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
-
-**Details:** ⭐ 112,765 `TypeScript` `ai-design`, `byok`, `design-systems`, `claude-design`, `hermes-agent`
-
-> 🤖 *Kollaborativer KI-Design-Workspace für Prototypen, Dashboards und Medien.*
-
-### [hyperframes](https://github.com/heygen-com/hyperframes)
-Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-
-**Details:** ⭐ 110,328 `TypeScript` `ai`, `animation`, `ffmpeg`, `gsap`, `html`
-
-> 🤖 *KI-Videobearbeitungssystem auf Basis von HTML-Rendering.*
-
-### [remotion](https://github.com/remotion-dev/remotion)
-🎥      Make videos programmatically with React
-
-**Details:** ⭐ 80,301 `TypeScript` `react`, `video`, `javascript`
-
-> 🤖 *Framework zur Erstellung von Videos mit React und Programmiercode.*
-
-### [open-codesign](https://github.com/OpenCoworkAI/open-codesign)
-Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.
-
-**Details:** ⭐ 8,359 `TypeScript` `ai-design`, `anthropic`, `byok`, `claude-design`, `desktop-app`
-
-> 🤖 *Open-Source-Werkzeug zur automatischen Generierung von Prototypen und Folien.*
-
-### [design-os](https://github.com/buildermethods/design-os)
-The missing design process between your product idea and your codebase.
-
-**Details:** ⭐ 1,887 `TypeScript`
-
-> 🤖 *Design-Prozess-Tool zur Überführung von Produktideen in Code.*
-
-### [claude-artifact-runner](https://github.com/claudio-silva/claude-artifact-runner)
-From Claude Artifact to deployable React app — in seconds!
-
-**Details:** ⭐ 592 `TypeScript` `ai`, `artifacts`, `boilerplate`, `claude`, `react`
-
-> 🤖 *Tool zur Konvertierung von Claude-Artifacts in einsatzfähige React-Apps.*
-
-### [azure-diagrams-skill](https://github.com/cmb211087/azure-diagrams-skill)
-Generate professional technical diagrams with AI - Azure architecture (800+ icons), ERDs, business flowcharts, timelines, wireframes. For proposals, documentation & architecture reviews.
-
-**Details:** ⭐ 159 `Python` `ai`, `architecture`, `azure`, `claude`, `cloud-architecture`
-
-> 🤖 *Skill zur Erstellung technischer Azure-Architekturdiagramme.*
-
-### [wardley-maps-mermaid](https://github.com/tractorjuice/wardley-maps-mermaid)
-Mirror of swardley/WARDLEY-MAP-REPOSITORY with each map rendered as Mermaid wardley-beta alongside the OWM source. 100% component/link retention, |Δε|=0.
-
-**Details:** ⭐ 72 `Mermaid`
-
-> 🤖 *Rendering von Wardley Maps mittels Mermaid-Syntax.*
-
-### [architectures](https://github.com/jsoconno/architectures)
-Build architecture diagrams as code using Python.
-
-**Details:** ⭐ 58 `Python` `architecture`, `code`, `diagrams`, `azure`, `gcp`
-
-> 🤖 *Erstellung von Cloud-Architekturdiagrammen als Code in Python.*
-
-## 📂 macOS-Systemwerkzeuge & Client-Management
-
-### [Handy](https://github.com/cjpais/Handy)
-A free, open source, and extensible speech-to-text application that works completely offline.
-
-**Details:** ⭐ 43,144 `Rust` `speech-to-text`, `tauri-v2`, `accessibility`, `cross-platform`
-
-> 🤖 *Lokales, barrierefreies Speech-to-Text Werkzeug.*
-
-### [Ice](https://github.com/jordanbaird/Ice)
-Powerful menu bar manager for macOS
-
-**Details:** ⭐ 30,260 `Swift` `macos`, `menubar`, `statusbar`, `swift`, `swiftui`
-
-> 🤖 *Menüleisten-Verwaltungstool für macOS.*
-
-### [Claude-Usage-Tracker](https://github.com/hamed-elfayome/Claude-Usage-Tracker)
-Native macOS menu bar app for tracking Claude AI usage limits in real-time. Built with Swift/SwiftUI.
-
-**Details:** ⭐ 3,896 `Swift` `claude`, `claude-ai`, `claude-code`, `claudecode`, `macos`
-
-> 🤖 *macOS-Menüleisten-App zur Überwachung von Claude AI Nutzungslimits.*
-
-### [munki](https://github.com/munki/munki)
-Managed software installation for macOS —
-
-**Details:** ⭐ 3,495 `Swift`
-
-> 🤖 *Verwaltungssystem für die automatisierte Softwareverteilung auf macOS.*
-
-### [SupportApp](https://github.com/root3nl/SupportApp)
-The Support App is developed by Root3, specialized in managing Apple devices. Root3 offers consultancy and support for organizations to get the most out of their Apple devices and is based in The Netherlands (Halfweg).
-
-**Details:** ⭐ 803 `Swift`
-
-> 🤖 *Support-Oberfläche zur Hilfe und Diagnose auf macOS-Enterprise-Geräten.*
-
-### [SupportCompanion](https://github.com/macadmins/SupportCompanion)
-Self-service, device health and compliance for managed Macs. Works with Munki, Jamf Pro, Intune and Fleet.
-
-**Details:** ⭐ 194 `Swift` `fleetdm`, `helpdesk`, `intune`, `it-support`, `jamf`
-
-> 🤖 *Self-Service- und Status-App für verwaltete Mac-Arbeitsplätze.*
-
-### [yakety](https://github.com/badlogic/yakety)
-Voice recording and transcription app
-
-**Details:** ⭐ 120 `C`
-
-> 🤖 *Sprachaufnahmegerät und Transkriptions-App.*
-
-### [Irrlicht](https://github.com/ingo-eichhorst/Irrlicht)
-Claude Code session lights in your macOS menu bar — 🟣 🟠 🟢 ✦
-
-**Details:** ⭐ 106 `Go`
-
-> 🤖 *Menüleisten-Anwendung zur Anzeige des Status von Claude-Code-Sitzungen.*
-
-### [List-of-modern-Quick-Look-extensions](https://github.com/Oil3/List-of-modern-Quick-Look-extensions)
-List of modern .appex-based Quick Look Previewer extensions compatible with macOS 15 Sequoia and beyond. No deprecated quicklook qlgenerators.
-
-**Details:** ⭐ 87
-
-> 🤖 *Übersicht über moderne QuickLook-Vorschau-Erweiterungen für macOS.*
-
-### [callnotes](https://github.com/michaelczesun/callnotes)
-Calls become notes. Automatically. On-device transcription, speaker separation & AI summaries for macOS — from the menu bar.
-
-**Details:** ⭐ 7 `Swift` `ai`, `call-recording`, `macos`, `menubar-app`, `speaker-diarization`
-
-> 🤖 *macOS-Anwendung zur lokalen Transkription und Zusammenfassung von Anrufen.*
-
-## 📂 Anwendungs-Produktivität & Spezialsoftware
-
-### [nanochat](https://github.com/karpathy/nanochat)
-The best ChatGPT that $100 can buy.
-
-**Details:** ⭐ 61,415 `Python`
-
-> 🤖 *Schlanke Chat-Oberfläche für LLM-Interaktionen.*
-
-### [posthog](https://github.com/PostHog/posthog)
-:hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.
-
-**Details:** ⭐ 41,634 `Python` `analytics`, `python`, `react`, `javascript`, `typescript`
-
-> 🤖 *Produkt-Analyse, Session-Replay, A/B-Testing und Error-Tracking Platform.*
-
-### [astuto](https://github.com/astuto/astuto)
-A free, open source, self-hosted customer feedback tool 🦊
-
-**Details:** ⭐ 2,340 `TypeScript` `customer-feedback`, `self-hosted`, `ruby-on-rails`, `react`, `docker`
-
-> 🤖 *Self-Hosted Tool zum Sammeln und Verwalten von Kundenfeedback.*
-
-### [PrintSphere](https://github.com/cptkirki/PrintSphere)
-Round ESP32-S3 printer companion for Bambu Lab: live status, progress ring, camera snapshots, cloud + LAN sync, with touch on a circular display.
-
-**Details:** ⭐ 334 `C` `bambulab`, `dashboard`, `display`, `esp32`, `esp32-idf`
-
-> 🤖 *ESP32-basiertes Status-Display für Bambu Lab 3D-Drucker.*
-
-### [OneClick](https://github.com/arifszn/OneClick)
-Navigate to your favorite actions on the websites you love with just one click.
-
-**Details:** ⭐ 97 `JavaScript` `shortcuts`, `new`, `create-new-item`, `create-new`, `actions`
-
-> 🤖 *Browser-Erweiterung für Schnellzugriffe auf Webseiten-Aktionen.*
-
-### [LongHive](https://github.com/evandiewald/LongHive)
-A smart beehive monitoring system using edge computing and the Helium protocol. 
-
-**Details:** ⭐ 12 `C++`
-
-> 🤖 *Smartes Bienenstock-Überwachungssystem mit Edge-Computing.*
-
-### [ai-translator](https://github.com/claudio-silva/ai-translator)
-A web application that translates text of any length, using multiple AI models.
-
-**Details:** ⭐ 6 `TypeScript` `ai`, `translation`
-
-> 🤖 *Webanwendung zur Übersetzung langer Texte mit verschiedenen KI-Modellen.*
-
-### [ChurchTools](https://github.com/ftwegner/ChurchTools)
-ChurchTools Python code
-
-**Details:** ⭐ 2 `JavaScript`
-
-> 🤖 *Python-Schnittstelle zur Anbindung von ChurchTools-Systemen.*
-
-### [rovoswitch](https://github.com/yue99520/rovoswitch)
-A TypeScript CLI application for managing Rovo authentication profiles and executing authentication commands with encryption support.
-
-**Details:** ⭐ 2 `TypeScript` `ai`, `attlasian`, `auth`, `authentication`, `cli`
-
-> 🤖 *CLI-Tool zur Verwaltung von Rovo-Authentifizierungsprofilen.*
-
-### [MrAnderson](https://github.com/bazn/MrAnderson)
-Rasa Chatbot with Matrix42 integration
-
-**Details:** ⭐ 1 `Python`
-
-> 🤖 *Rasa-Chatbot mit Integration in Matrix42 IT-Service-Management.*
-
-## 📂 Wissenssammlungen, Dokumentation & Lernmaterialien
-
-### [eol-dr](https://github.com/potatoqualitee/eol-dr)
-🕊️ A crowd-sourced guide to help techs help their non-tech spouses / partners / parents / kids when we are at the end-of-life
-
-**Details:** ⭐ 5,331 `disaster-response`, `disaster-management`
-
-> 🤖 *Leitfaden für die Nachlass-Verwaltung digitaler Zugänge im Todesfall.*
-
-### [ram-altman](https://github.com/IainKay/ram-altman)
-Monitors your RAM and reports any "quite terrible" unused capacity directly to the CEO of OpenAI.
-
-**Details:** ⭐ 2,502 `Shell` `bash`, `cron`, `dram`, `email`, `humor`
-
-> 🤖 *Parodistisches Monitoring-Skript für Arbeitsspeicher.*
-
-### [docToolchain](https://github.com/docToolchain/docToolchain)
-a AsciiDoc Toolchain for technical Software Documentation, focused on Software Architecture Documentation
-
-**Details:** ⭐ 879 `Groovy` `docs-as-code`, `asciidoc`, `asciidoctor`, `asciidoctor-diagram`, `asciidoctor-pdf`
-
-> 🤖 *AsciiDoc-Toolchain für Software-Architektur-Dokumentation nach arc42.*
+> 🤖 *PowerShell-Modul zur Interaktion mit CrowdStrike APIs.*
 
 ### [Kubernetes-Workshop](https://github.com/PlatformRelay/Kubernetes-Workshop)
 Free, vendor-neutral, hands-on Kubernetes workshop with 28 modules, a three-day curriculum, standalone labs, Slidev decks and PDF releases.
 
 **Details:** ⭐ 244 `JavaScript` `gitops`, `kubernetes`, `slidev`, `workshop`, `cloud-native`
 
-> 🤖 *Kostenloser, herstellerneutraler Kubernetes-Schulungskurs mit Übungen.*
+> 🤖 *Schulungsmaterialien und Übungen für Kubernetes und Cloud-Native Technologien.*
 
-### [free-privacy-notice](https://github.com/juro-privacy/free-privacy-notice)
-Open source privacy notice design patterns.
+### [azure-diagrams-skill](https://github.com/cmb211087/azure-diagrams-skill)
+Generate professional technical diagrams with AI - Azure architecture (800+ icons), ERDs, business flowcharts, timelines, wireframes. For proposals, documentation & architecture reviews.
 
-**Details:** ⭐ 174 `HTML` `privacy-notice`, `icons`, `legal-documents`
+**Details:** ⭐ 159 `Python` `ai`, `architecture`, `azure`, `claude`, `cloud-architecture`
 
-> 🤖 *Muster und Design-Pattern für rechtliche Datenschutzhinweise.*
+> 🤖 *Skill zur automatischen Generierung von Azure-Architektur-Diagrammen.*
 
-### [docfx-companion-tools](https://github.com/Ellerbach/docfx-companion-tools)
-A suite of tools, pipelines templates to take the very best of DocFX
+### [architectures](https://github.com/jsoconno/architectures)
+Build architecture diagrams as code using Python.
 
-**Details:** ⭐ 78 `C#` `api-documentation`, `ci-cd`, `csharp`, `developer-tools`, `docfx`
+**Details:** ⭐ 58 `Python` `architecture`, `code`, `diagrams`, `azure`, `gcp`
 
-> 🤖 *Werkzeuge und CI/CD-Pipelines für das Dokumentationssystem DocFX.*
+> 🤖 *Python-Bibliothek zum Zeichnen von Cloud-Architektur-Diagrammen als Code.*
 
-### [claude-certified-architect](https://github.com/mrKindly/claude-certified-architect)
-Claude Certified Architect: Exam Prep & Practice Questions A comprehensive collection of practice questions and detailed answers designed for professionals preparing for the Claude Certified Architect certification. This repository covers core architectural patterns, Anthropic’s model capabilities, and implementation best practices.
+### [DriftMaester](https://github.com/jflieben/DriftMaester)
+Plug and play Azure implementation of Maester including drift detection and regression alerting
 
-**Details:** ⭐ 22
+**Details:** ⭐ 38 `PowerShell`
 
-> 🤖 *Vorbereitungsmaterialien und Übungsfragen für die Claude Architect Zertifizierung.*
+> 🤖 *Azure-Werkzeug zur Erkennung von Konfigurationsabweichungen.*
 
-### [githubbuch.github.io](https://github.com/githubbuch/githubbuch.github.io)
-Das Repository zum Buch “GitHub - Eine praktische Einführung”
+### [foundry-sample-rapid-response](https://github.com/CrowdStrike/foundry-sample-rapid-response)
+Rapid Response sample Foundry app
 
-**Details:** ⭐ 16 `HTML` `github`, `github-pages`, `github-actions`, `book`, `buch`
+**Details:** ⭐ 21 `TypeScript` `falcon-foundry`
 
-> 🤖 *Begleitendes Repository zum Fachbuch über GitHub.*
+> 🤖 *Beispiel-Anwendung für CrowdStrike Falcon Foundry (Incident Response).*
 
-### [Documentation](https://github.com/Deyda/Documentation)
-A collection of PowerShell-based documentation tools and templates for IT environments. Includes scripts to automatically generate, export, or format technical documentation in Word, Excel, or PDF formats.
+### [foundry-sample-mitre](https://github.com/CrowdStrike/foundry-sample-mitre)
+Triage with MITRE Attack sample Foundry app
 
-**Details:** ⭐ 7 `PowerShell`
+**Details:** ⭐ 17 `CSS` `falcon-foundry`
 
-> 🤖 *PowerShell-basierte Tools zur automatischen Generierung von IT-Dokumentationen.*
+> 🤖 *Beispiel-Anwendung für CrowdStrike Falcon Foundry (MITRE Triaging).*
 
-### [CleanRoom](https://github.com/voku/CleanRoom)
-A scary story about software licenses.
-
-**Details:** ⭐ 1 `TypeScript`
-
-> 🤖 *Lerngeschichte über Softwarelizenzen und Urheberrecht.*
-
-## 📂 Kontext-Engineering & Spezifikationsgestützte Entwicklung
-
-### [spec-kit](https://github.com/github/spec-kit)
-💫 Toolkit to help you get started with SDD or any other process!
-
-**Details:** ⭐ 156,234 `Python` `ai`, `copilot`, `development`, `engineering`, `prd`
-
-> 🤖 *Toolkit für die Erstellung von PRDs und Spezifikationen in SDD-Prozessen.*
-
-### [OpenSpec](https://github.com/Fission-AI/OpenSpec)
-Spec-driven development (SDD) for AI coding assistants.
-
-**Details:** ⭐ 77,408 `TypeScript` `spec`, `ai`, `context-engineering`, `engineering`, `planning`
-
-> 🤖 *Framework für spezifikationsgesteuerte Entwicklung (SDD) mit KI.*
-
-### [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
-Breakthrough Method for Agile Ai Driven Development
-
-**Details:** ⭐ 57,009 `Python` `agile`, `ai`, `context-engineering`, `spec-driven-development`, `sdlc`
-
-> 🤖 *Methode für agile, kontext- und spezifikationsgesteuerte KI-Softwareentwicklung.*
-
-### [agent-os](https://github.com/buildermethods/agent-os)
-Agent OS is a system for injecting your codebase standards and writing better specs for spec-driven development.
-
-**Details:** ⭐ 5,704 `Shell`
-
-> 🤖 *System zur Einbindung von Codebase-Standards und Erstellung strukturierter Spezifikationen.*
-
-### [weft](https://github.com/WeaveMindAI/weft)
-A programming language for AI orchestrations
-
-**Details:** ⭐ 2,108 `Rust`
-
-> 🤖 *Spezialisierte Programmiersprache für KI-Orchestrierungsabläufe.*
-
-### [Semantic-Anchors](https://github.com/LLM-Coding/Semantic-Anchors)
-A curated catalog of 230+ semantic anchors: well-defined terms like arc42, TDD London School or tracer bullet that activate deep, consistent knowledge in LLMs. Use them in prompts, skills and agent instructions instead of spelling out methods yourself.
-
-**Details:** ⭐ 555 `JavaScript` `agentic-coding`, `ai-agents`, `claude-code`, `llm`, `prompt-engineering`
-
-> 🤖 *Katalog definierter Fachbegriffe zur präzisen Kontextaktivierung in LLMs.*
-
-### [speckit-companion](https://github.com/alfredoperez/speckit-companion)
-VS Code extension for spec-driven development — manage specs, workflows, and steering docs for AI CLI tools (Claude Code, Gemini CLI, Copilot CLI)
-
-**Details:** ⭐ 121 `HTML` `ai-tools`, `claude-code`, `developer-tools`, `spec-driven-development`, `typescript`
-
-> 🤖 *VS Code Erweiterung zur Verwaltung von Spezifikationen und Steering-Dokumenten.*
-
-### [sketch2prompt](https://github.com/jmassengille/sketch2prompt)
-sketch2prompt is meant to promote better system design, security, and code quality in a way that does not hijack creativity from the builder
-
-**Details:** ⭐ 53 `TypeScript` `ai-tools`, `developer-tools`, `vibecoding`
-
-> 🤖 *Tool zur Generierung strukturierter Prompts aus Systemdesign-Skizzen.*
-
-### [Spec-Driven](https://github.com/LLM-Coding/Spec-Driven)
+### [DevOps_Pipelines](https://github.com/ztrhgf/DevOps_Pipelines)
 Keine Beschreibung verfügbar
 
-**Details:** ⭐ 10
+**Details:** ⭐ 13
 
-> 🤖 *Ressourcen und Konzepte rund um spezifikationsgesteuerte Entwicklung.*
+> 🤖 *Vorlagen und Konfigurationen für CI/CD-Pipelines.*
 
-## 📂 RAG, Wissensdatenbanken & Daten-Verarbeitung
+## 📂 Software-Entwicklung & Web-Plattformen
 
-### [mempalace](https://github.com/MemPalace/mempalace)
-The best-benchmarked open-source AI memory system. And it's free.
+### [excalidraw](https://github.com/excalidraw/excalidraw)
+Virtual whiteboard for sketching hand-drawn like diagrams
 
-**Details:** ⭐ 61,029 `Python` `ai`, `chromadb`, `llm`, `mcp`, `memory`
+**Details:** ⭐ 137,711 `TypeScript` `productivity`, `collaboration`, `diagrams`, `drawing`, `whiteboard`
 
-> 🤖 *Open-Source Langzeitspeicher-System für KI-Anwendungen.*
+> 🤖 *Web-basiertes Whiteboard-Tool für handgezeichnete Diagramme.*
 
-### [CyberChef](https://github.com/gchq/CyberChef)
-The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis
+### [awesome-readme](https://github.com/matiassingers/awesome-readme)
+A curated list of awesome READMEs
 
-**Details:** ⭐ 36,791 `JavaScript` `data-analysis`, `data-manipulation`, `encryption`, `encoding`, `compression`
+**Details:** ⭐ 21,867 `awesome-list`, `awesome`, `list`, `readme`
 
-> 🤖 *Web-Anwendung zur Datenkonvertierung, Analyse, Dekodierung und Verschlüsselung.*
-
-### [Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai)
-Python scraper based on AI
-
-**Details:** ⭐ 33,173 `Python` `scraping`, `scraping-python`, `llm`, `web-crawler`, `web-scraping`
-
-> 🤖 *Web-Scraping-Bibliothek auf Basis von Sprachmodellen und RAG.*
-
-### [RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)
-This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.
-
-**Details:** ⭐ 30,781 `Jupyter Notebook` `rag`, `tutorials`, `langchain`, `llama-index`, `llms`
-
-> 🤖 *Sammlung fortgeschrittener Techniken für Retrieval-Augmented Generation.*
-
-### [presidio](https://github.com/data-privacy-stack/presidio)
-An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.
-
-**Details:** ⭐ 12,399 `Python` `python`, `pii`, `privacy`, `data-anonymization`, `de-identification`
-
-> 🤖 *Framework zur Anonymisierung und Maskierung sensibler PII-Daten.*
-
-### [german-ocr](https://github.com/Keyvanhardani/german-ocr)
-German-OCR is specifically trained to extract text from German documents including invoices, receipts, forms, and other business documents.
-
-**Details:** ⭐ 119 `Python` `fine-tuning`, `llm`, `lora`, `ocr`, `german-ocr`
-
-> 🤖 *Spezialisiertes OCR-Modell zur Extraktion von Text aus deutschen Dokumenten.*
-
-### [neps](https://github.com/automl/neps)
-Neural Pipeline Search (NePS): Helps deep learning experts find the best neural pipeline.
-
-**Details:** ⭐ 89 `Python` `deep-learning`, `hyperparameter-optimization`, `neural-architecture-search`, `neural-pipeline-search`, `automl`
-
-> 🤖 *Bibliothek für Neural Architecture Search und Hyperparameter-Optimierung.*
-
-### [rag-template](https://github.com/stackitcloud/rag-template)
-Template for AI chatbots & document management using Retrieval-Augmented Generation with vector search and FastAPI.
-
-**Details:** ⭐ 88 `Python` `ai`, `fastapi`, `llm`, `ollama`, `python`
-
-> 🤖 *Vorlage für KI-Chatbots mit RAG und Vektordatenbank-Anbindung.*
-
-### [oi-architecture](https://github.com/ruKurz/oi-architecture)
-A conceptual architecture for how organizations transform data into knowledge, decisions, and action.
-
-**Details:** ⭐ 5 `TypeScript` `ai`, `architecture-framework`, `enterprise-architecture`, `knowledge-management`, `organizational-intelligence`
-
-> 🤖 *Architektur-Framework zur Transformation von Daten in organisatorisches Wissen.*
-
-## 📂 Frontend-UI & Anwendungsentwicklung
+> 🤖 *Beispielsammlung für gut gestaltete README-Dateien.*
 
 ### [tremor-npm](https://github.com/tremorlabs/tremor-npm)
 React components to build charts and dashboards
 
 **Details:** ⭐ 16,462 `TypeScript` `reactjs`, `tailwindcss`, `ui-system`, `typescript`, `react-components`
 
-> 🤖 *React-Komponentenbibliothek für Dashboards und Datenvisualisierung.*
-
-### [komorebi](https://github.com/LGUG2Z/komorebi)
-A tiling window manager for Windows 🍉
-
-**Details:** ⭐ 15,480 `Rust` `tiling-window-manager`, `windows`, `rust`, `autohotkey`, `palestine`
-
-> 🤖 *Tiling-Window-Manager für das Windows-Betriebssystem.*
+> 🤖 *React-Komponenten-Bibliothek für Dashboards und Datenvisualisierung.*
 
 ### [microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml)
 WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applications.
 
 **Details:** ⭐ 8,725 `C++` `desktop`, `windows`, `xaml`, `fluent-design`, `csharp`
 
-> 🤖 *WinUI-Steuerelemente-Bibliothek für native Windows-Desktop-Anwendungen.*
+> 🤖 *WinUI-Steuerelement-Bibliothek für native Windows-Anwendungen.*
 
-### [markdoc](https://github.com/markdoc/markdoc)
-A powerful, flexible, Markdown-based authoring framework.
+### [Microsoft-Teams-Samples](https://github.com/OfficeDev/Microsoft-Teams-Samples)
+Welcome to the Microsoft Teams samples repository. Here you will find task-focused samples in C#, JavaScript and TypeScript to help you get started with the Microsoft Teams App!
 
-**Details:** ⭐ 8,542 `TypeScript` `authoring`, `documentation`, `markdoc`, `markdown`, `react`
+**Details:** ⭐ 1,416
 
-> 🤖 *Markdown-basiertes Authoring-Framework für Dokumentationsseiten.*
+> 🤖 *Code-Beispiele für die Entwicklung von Microsoft Teams Apps.*
 
-### [yasb](https://github.com/amnweb/yasb)
-A highly configurable Windows status bar written in Python. 
+### [cmd](https://github.com/merill/cmd)
+Repository hosting site for cmd.ms
 
-**Details:** ⭐ 5,950 `Python` `python`, `ricing`, `status-bar`, `statusbar`, `task-bar`
+**Details:** ⭐ 197 `JavaScript`
 
-> 🤖 *Anpassbare Statusleisten-Anwendung für Windows-Desktops.*
+> 🤖 *Webdienst für direkte Befehlskürzel (cmd.ms).*
+
+### [marketplace](https://github.com/AI-Unified-Process/marketplace)
+Keine Beschreibung verfügbar
+
+**Details:** ⭐ 183 `Java`
+
+> 🤖 *Java-basiertes Marktplatz-Anwendungs-Repository.*
+
+### [OneClick](https://github.com/arifszn/OneClick)
+Navigate to your favorite actions on the websites you love with just one click.
+
+**Details:** ⭐ 97 `JavaScript` `shortcuts`, `new`, `create-new-item`, `create-new`, `actions`
+
+> 🤖 *Browser-Erweiterung für Schnellzugriffe und Shortcuts auf Webseiten.*
+
+### [githubbuch.github.io](https://github.com/githubbuch/githubbuch.github.io)
+Das Repository zum Buch “GitHub - Eine praktische Einführung”
+
+**Details:** ⭐ 16 `HTML` `github`, `github-pages`, `github-actions`, `book`, `buch`
+
+> 🤖 *Begleitendes Repository für ein Fachbuch zu GitHub und GitHub Actions.*
+
+### [OfficeDev-Samples](https://github.com/dream-365/OfficeDev-Samples)
+Office addins development
+
+**Details:** ⭐ 14
+
+> 🤖 *Entwicklungsbeispiele für Microsoft Office Add-ins.*
+
+### [rovoswitch](https://github.com/yue99520/rovoswitch)
+A TypeScript CLI application for managing Rovo authentication profiles and executing authentication commands with encryption support.
+
+**Details:** ⭐ 2 `TypeScript` `ai`, `attlasian`, `auth`, `authentication`, `cli`
+
+> 🤖 *CLI-Tool zur Verwaltung von Authentifizierungsprofilen.*
+
+### [ChurchTools](https://github.com/ftwegner/ChurchTools)
+ChurchTools Python code
+
+**Details:** ⭐ 2 `JavaScript`
+
+> 🤖 *Python/JavaScript-Code zur Integration mit der ChurchTools-API.*
+
+### [CleanRoom](https://github.com/voku/CleanRoom)
+A scary story about software licenses.
+
+**Details:** ⭐ 1 `TypeScript`
+
+> 🤖 *Lehrreiches Projekt über Open-Source-Softwarelizenzen.*
+
+## 📂 KI-Generierung für Design & Audio/Video
+
+### [open-design](https://github.com/nexu-io/open-design)
+The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
+
+**Details:** ⭐ 112,862 `TypeScript` `ai-design`, `byok`, `design-systems`, `claude-design`, `hermes-agent`
+
+> 🤖 *Kollaborativer KI-Design-Workspace für Prototypen, UI und Medien.*
+
+### [hyperframes](https://github.com/heygen-com/hyperframes)
+Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+
+**Details:** ⭐ 110,762 `TypeScript` `ai`, `animation`, `ffmpeg`, `gsap`, `html`
+
+> 🤖 *KI-Videobearbeitungswerkzeug zur skriptbasierten Erstellung von Motion Graphics.*
+
+### [remotion](https://github.com/remotion-dev/remotion)
+🎥      Make videos programmatically with React
+
+**Details:** ⭐ 80,468 `TypeScript` `react`, `video`, `javascript`
+
+> 🤖 *Framework zur programmatischen Videoerstellung mittels React.*
+
+### [Handy](https://github.com/cjpais/Handy)
+A free, open source, and extensible speech-to-text application that works completely offline.
+
+**Details:** ⭐ 43,272 `Rust` `speech-to-text`, `tauri-v2`, `accessibility`, `cross-platform`
+
+> 🤖 *Offline-Anwendung für Sprach-zu-Text-Transkription.*
+
+### [flux](https://github.com/black-forest-labs/flux)
+Official inference repo for FLUX.1 models
+
+**Details:** ⭐ 26,113 `Python`
+
+> 🤖 *Offizielle Inferenz-Bibliothek für FLUX.1 Bildgenerierungsmodelle.*
+
+### [visual-explainer](https://github.com/nicobailon/visual-explainer)
+Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
+
+**Details:** ⭐ 11,841 `JavaScript`
+
+> 🤖 *Skill zur Generierung visueller HTML-Seiten für Prüfberichte und Pläne.*
+
+### [open-codesign](https://github.com/OpenCoworkAI/open-codesign)
+Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.
+
+**Details:** ⭐ 8,363 `TypeScript` `ai-design`, `anthropic`, `byok`, `claude-design`, `desktop-app`
+
+> 🤖 *Lokales Tool zur Generierung von UI-Prototypen und Folien per Prompt.*
+
+### [flux2](https://github.com/black-forest-labs/flux2)
+Official inference repo for FLUX.2 models
+
+**Details:** ⭐ 2,946 `Python`
+
+> 🤖 *Offizielle Inferenz-Bibliothek für FLUX.2 Bildgenerierungsmodelle.*
 
 ### [SOMA](https://github.com/Kai-Jungsthoefel/SOMA)
 Desktop app for designing parametric 3D models in CadQuery together with the coding agent of your choice
 
 **Details:** ⭐ 639 `TypeScript` `3d-printing`, `agent`, `agentic-ai`, `cad`, `cadquery`
 
-> 🤖 *Desktop-Anwendung für parametrisches 3D-CAD-Design mit KI.*
+> 🤖 *Desktop-Anwendung zur agentengestützten Erstellung parametrischer 3D-CAD-Modelle.*
 
-### [frames-cli](https://github.com/viticci/frames-cli)
-Frame screenshots and screen recordings taken on Apple devices with official product bezels.
+### [yakety](https://github.com/badlogic/yakety)
+Voice recording and transcription app
 
-**Details:** ⭐ 525 `Python`
+**Details:** ⭐ 120 `C`
 
-> 🤖 *Tool zum Hinzufügen von Geräte-Rahmen um Screenshots.*
+> 🤖 *Anwendung zur Sprachaufzeichnung und Transkription.*
 
-### [createicns](https://github.com/jordanbaird/createicns)
-Create 'icns' and 'iconset' files from standard images
+### [callnotes](https://github.com/michaelczesun/callnotes)
+Calls become notes. Automatically. On-device transcription, speaker separation & AI summaries for macOS — from the menu bar.
 
-**Details:** ⭐ 56 `Swift` `icns`, `icon`, `command-line`, `command-line-tool`, `swift`
+**Details:** ⭐ 7 `Swift` `ai`, `call-recording`, `macos`, `menubar-app`, `speaker-diarization`
 
-> 🤖 *CLI-Tool zur Erstellung von macOS-Icon-Dateien.*
+> 🤖 *Lokale Transkription, Sprechertrennung und Zusammenfassung von Gesprächen.*
 
 ### [drawing2cad](https://github.com/hackhog/drawing2cad)
 Keine Beschreibung verfügbar
 
 **Details:** ⭐ 4 `Python`
 
-> 🤖 *Konvertierungstool von Zeichnungen in CAD-Modelle.*
+> 🤖 *Werkzeug zur Umwandlung von 2D-Zeichnungen in CAD-Modelle.*
 
-## 📂 Entra ID & Identity Management
+## 📂 Self-Hosted Anwendungen & Dokumentation
 
-### [kanidm](https://github.com/kanidm/kanidm)
-Kanidm: A simple, secure, and fast identity management platform
+### [obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
-**Details:** ⭐ 5,687 `Rust` `identity`, `identity-management`, `idm`, `rust`, `security`
+**Details:** ⭐ 59,378 `Shell` `claude`, `codex`, `obsidian`, `skills`, `cli`
 
-> 🤖 *Eigenständige Identitätsmanagement-Plattform mit OIDC und LDAP.*
+> 🤖 *Integrationen zur Agentennutzung mit Obsidian und Markdown-Bases.*
 
-### [ROADtools](https://github.com/dirkjanm/ROADtools)
-A collection of Azure AD/Entra tools for offensive and defensive security purposes
+### [posthog](https://github.com/PostHog/posthog)
+:hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.
 
-**Details:** ⭐ 2,815 `Python` `azure-active-directory`, `azuread`, `microsoft-graph`, `python`
+**Details:** ⭐ 41,659 `Python` `analytics`, `python`, `react`, `javascript`, `typescript`
 
-> 🤖 *Framework zur Analyse und Erkundung von Azure AD/Entra-Umgebungen.*
+> 🤖 *Plattform für Produktanalysen, Session-Replays und Fehler-Tracking.*
 
-### [ActiveDirectoryTierModel](https://github.com/microsoft/ActiveDirectoryTierModel)
-Deployment of an Active Directory Tier Model structure to support Tier 0, Tier 1, and Tier 2 objects.
+### [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin)
+A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP.
 
-**Details:** ⭐ 428 `PowerShell`
+**Details:** ⭐ 24,365
 
-> 🤖 *Implementierungsskripte für Active Directory Tiered-Administrative-Modelle.*
+> 🤖 *Sammlung von Softwarelösungen für Systemadministratoren.*
 
-### [azuread](https://github.com/msandbu/azuread)
+### [markdoc](https://github.com/markdoc/markdoc)
+A powerful, flexible, Markdown-based authoring framework.
+
+**Details:** ⭐ 8,546 `TypeScript` `authoring`, `documentation`, `markdoc`, `markdown`, `react`
+
+> 🤖 *Markdown-basiertes Authoring-Framework für Dokumentationsportale.*
+
+### [cabot](https://github.com/arachnys/cabot)
+Self-hosted, easily-deployable monitoring and alerts service - like a lightweight PagerDuty
+
+**Details:** ⭐ 5,666 `JavaScript` `django`, `python`, `graphite`, `monitoring`, `devops`
+
+> 🤖 *Self-hosted Dienst für Server-Monitoring und Alarmierung.*
+
+### [astuto](https://github.com/astuto/astuto)
+A free, open source, self-hosted customer feedback tool 🦊
+
+**Details:** ⭐ 2,340 `TypeScript` `customer-feedback`, `self-hosted`, `ruby-on-rails`, `react`, `docker`
+
+> 🤖 *Self-hosted Feedback-Management-System zur Erfassung von Kundenwünschen.*
+
+### [Rackula](https://github.com/RackulaLives/Rackula)
+rack layout designer
+
+**Details:** ⭐ 1,847 `TypeScript` `drag-and-drop`, `homelab`, `rack`, `self-host`, `server-rack`
+
+> 🤖 *Visualisierungstool zur Planung von Server-Racks und Rechenzentren.*
+
+### [cryptgeon](https://github.com/cupcakearmy/cryptgeon)
+cryptgeon is a secure, open source note / file sharing service inspired by PrivNote written in rust & svelte.
+
+**Details:** ⭐ 1,595 `Svelte` `private-notes`, `privnote`, `secure-notes`, `note-sharing`, `file-sharing`
+
+> 🤖 *Self-hosted Dienst zum sicheren Teilen verschlüsselter Notizen und Dateien.*
+
+### [docToolchain](https://github.com/docToolchain/docToolchain)
+a AsciiDoc Toolchain for technical Software Documentation, focused on Software Architecture Documentation
+
+**Details:** ⭐ 879 `Groovy` `docs-as-code`, `asciidoc`, `asciidoctor`, `asciidoctor-diagram`, `asciidoctor-pdf`
+
+> 🤖 *Docs-as-Code Werkzeugkette für AsciiDoc und Software-Architekturdokumentation.*
+
+### [docfx-companion-tools](https://github.com/Ellerbach/docfx-companion-tools)
+A suite of tools, pipelines templates to take the very best of DocFX
+
+**Details:** ⭐ 78 `C#` `api-documentation`, `ci-cd`, `csharp`, `developer-tools`, `docfx`
+
+> 🤖 *Erweiterungen zur Erstellung technischer Dokumentationen mit DocFX.*
+
+### [awesome-selfhosted](https://github.com/binwiederhier/awesome-selfhosted)
+A list of Free Software network services and web applications which can be hosted on your own servers
+
+**Details:** ⭐ 12
+
+> 🤖 *Liste von Open-Source-Netzwerkdiensten für das Self-Hosting.*
+
+### [Documentation](https://github.com/Deyda/Documentation)
+A collection of PowerShell-based documentation tools and templates for IT environments. Includes scripts to automatically generate, export, or format technical documentation in Word, Excel, or PDF formats.
+
+**Details:** ⭐ 7 `PowerShell`
+
+> 🤖 *PowerShell-Tools zur automatischen Generierung von IT-Dokumentationen.*
+
+## 📂 Coding-Assistenten & Entwickler-Werkzeuge
+
+### [rea](https://github.com/morluto/rea)
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+
+**Details:** ⭐ 505,145 `TypeScript` `cli`, `mcp`, `agent-skills`, `dsh-plugin`, `claude-code`
+
+> 🤖 *Reverse-Engineering-Tools und Vorlagen für KI-gestütztes Binär- und App-Verständnis.*
+
+### [claude-code](https://github.com/anthropics/claude-code)
+Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+
+**Details:** ⭐ 159,822 `TypeScript`
+
+> 🤖 *Terminal-basiertes Coding-Tool zur direkten Codebase-Bearbeitung via LLM.*
+
+### [caveman](https://github.com/JuliusBrussee/caveman)
+why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
+
+**Details:** ⭐ 127,752 `Go` `ai`, `anthropic`, `caveman`, `claude`, `claude-code`
+
+> 🤖 *Proxy und Skill zur Reduzierung des Token-Verbrauchs bei LLM-Antworten.*
+
+### [kilocode](https://github.com/Kilo-Org/kilocode)
+Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
+
+**Details:** ⭐ 28,353 `TypeScript` `ai-coding`, `vscode`, `vscode-extension`, `ai-developer-tools`, `chatgpt`
+
+> 🤖 *Plattform und Editor-Erweiterung für KI-unterstütztes Software-Engineering.*
+
+### [Roo-Code](https://github.com/RooCodeInc/Roo-Code)
+Roo Code gives you a whole dev team of AI agents in your code editor.
+
+**Details:** ⭐ 24,218 `TypeScript`
+
+> 🤖 *Editor-Erweiterung zur Einbindung autonomer Dev-Team-Agenten.*
+
+### [Aperant](https://github.com/AndyMik90/Aperant)
+Autonomous multi-session AI coding
+
+**Details:** ⭐ 14,632 `TypeScript`
+
+> 🤖 *Werkzeug für autonome, sitzungsübergreifende Programmieraufgaben.*
+
+### [claude-code-action](https://github.com/anthropics/claude-code-action)
 Keine Beschreibung verfügbar
 
-**Details:** ⭐ 200
+**Details:** ⭐ 10,386 `TypeScript`
 
-> 🤖 *Skripte und Ressourcen zur Administration von Azure Active Directory.*
+> 🤖 *Automatisierte GitHub Action zur Integration von Claude Code in CI/CD-Pipelines.*
 
-### [entra-ca-insight](https://github.com/emiliensocchi/entra-ca-insight)
-Discover gaps in Entra Conditional Access policies before attackers do
+### [Claude-Usage-Tracker](https://github.com/hamed-elfayome/Claude-Usage-Tracker)
+Native macOS menu bar app for tracking Claude AI usage limits in real-time. Built with Swift/SwiftUI.
 
-**Details:** ⭐ 140 `Python`
+**Details:** ⭐ 3,897 `Swift` `claude`, `claude-ai`, `claude-code`, `claudecode`, `macos`
 
-> 🤖 *Analyse-Werkzeug für Lücken in Entra Conditional Access Policy-Regeln.*
+> 🤖 *macOS-Menüleisten-App zur Überwachung von Nutzungslimits bei KI-Coding-Tools.*
 
-### [SimpleLapsGui](https://github.com/htcfreek/SimpleLapsGui)
-A simple and fast GUI for Microsoft LAPS (legacy) and Windows LAPS. With this tool you can query passwords and change the expiration timestamp.
+### [Irrlicht](https://github.com/ingo-eichhorst/Irrlicht)
+Claude Code session lights in your macOS menu bar — 🟣 🟠 🟢 ✦
 
-**Details:** ⭐ 83 `PowerShell` `laps`, `microsoft`, `windows`, `passwords`, `active-directory`
+**Details:** ⭐ 106 `Go`
 
-> 🤖 *Grafische Oberfläche zur Verwaltung von Microsoft LAPS-Passwörtern.*
+> 🤖 *Statusanzeige für aktive Claude-Code-Sitzungen in der macOS-Menüleiste.*
 
-### [Entra-Tiering-Security-Model](https://github.com/workoho/Entra-Tiering-Security-Model)
-Implement a powerful Tiering Security Model in Microsoft Entra for your Cloud Administrator identities using Azure Automation.
+### [toktoken](https://github.com/mauriziofonte/toktoken)
+TokToken is a fast, single-binary C codebase indexer for AI coding agents. Powered by universal-ctags and SQLite FTS5, it provides precise symbol search, dependency tracking, and an MCP server. TokToken reduces LLM context token usage by 88-99% by retrieving exact code symbols instead of reading entire files. Zero runtime dependencies.
 
-**Details:** ⭐ 62 `PowerShell` `cloud-administration`, `cybersecurity`, `enterprise-architecture`, `enterprise-security`, `microsoft-365-fundamentals`
+**Details:** ⭐ 61 `C`
 
-> 🤖 *Sicherheits-Tiering-Modell für administrative Identitäten in Microsoft Entra.*
+> 🤖 *C-Codebase-Indexer zur Bereitstellung präziser Symbol-Kontexte für LLMs.*
 
-### [PK-AADAppReg](https://github.com/Semperis/PK-AADAppReg)
-Keine Beschreibung verfügbar
+### [claude-dashboard](https://github.com/PeterHueer/claude-dashboard)
+A local web dashboard for Claude Code to manage skills, MCP servers, plugins, agents and custom slash commands — all in one place. Start with /dashboard inside Claude Code.
 
-**Details:** ⭐ 51 `PowerShell`
+**Details:** ⭐ 3 `JavaScript`
 
-> 🤖 *Automatisierung von App-Registrierungen in Azure Active Directory.*
+> 🤖 *Lokales Web-Dashboard zur Verwaltung von Claude Code Befehlen und Plugins.*
 
-### [WHfBChecks](https://github.com/onpremcloudguy/WHfBChecks)
-A group of PowerShell scripts to check that your environment is ready for Windows Hello for Business - Hybrid Key Trust
+## 📂 System-Werkzeuge, Ricing & Remote Management
 
-**Details:** ⭐ 26 `PowerShell`
+### [rclone](https://github.com/rclone/rclone)
+"rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files
 
-> 🤖 *PowerShell-Skripte zur Bereitschaftsprüfung von Windows Hello for Business.*
+**Details:** ⭐ 61,806 `Go` `golang`, `go`, `cloud-storage`, `s3`, `openstack-swift`
 
-## 📂 Microsoft Intune & Endpoint Management
+> 🤖 *Kommandozeilenprogramm zur Synchronisation und Verwaltung von Cloud-Speichern.*
+
+### [komorebi](https://github.com/LGUG2Z/komorebi)
+A tiling window manager for Windows 🍉
+
+**Details:** ⭐ 15,485 `Rust` `tiling-window-manager`, `windows`, `rust`, `autohotkey`, `palestine`
+
+> 🤖 *Tiling Window Manager für das Fenstermanagement unter Windows.*
+
+### [mRemoteNG](https://github.com/mRemoteNG/mRemoteNG)
+mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager.
+
+**Details:** ⭐ 11,275 `C#` `mremoteng`, `rdp`, `ssh`, `remote-desktop`, `remote-access`
+
+> 🤖 *Tab-basierter Verwalter für Remote-Desktop- und SSH-Verbindungen.*
+
+### [yasb](https://github.com/amnweb/yasb)
+A highly configurable Windows status bar written in Python. 
+
+**Details:** ⭐ 5,953 `Python` `python`, `ricing`, `status-bar`, `statusbar`, `task-bar`
+
+> 🤖 *Anpassbare Statusleiste für Windows-Desktops.*
+
+### [klogg](https://github.com/variar/klogg)
+Really fast log explorer based on glogg project
+
+**Details:** ⭐ 3,593 `C++` `logs`, `windows`, `linux`, `macos`, `cross-platform`
+
+> 🤖 *Schneller Logfile-Viewer zur Analyse großer Protokolldateien.*
+
+### [ram-altman](https://github.com/IainKay/ram-altman)
+Monitors your RAM and reports any "quite terrible" unused capacity directly to the CEO of OpenAI.
+
+**Details:** ⭐ 2,505 `Shell` `bash`, `cron`, `dram`, `email`, `humor`
+
+> 🤖 *Überwachungstool für den Arbeitsspeicher.*
+
+### [openssh-portable](https://github.com/PowerShell/openssh-portable)
+Portable OpenSSH, all Win32-OpenSSH releases and wiki are managed at https://github.com/powershell/Win32-OpenSSH
+
+**Details:** ⭐ 2,095 `C` `openssh`, `openssh-server`, `windows`, `win32`
+
+> 🤖 *OpenSSH-Portierung für Windows-Systeme.*
 
 ### [windows-dev-box-setup-scripts](https://github.com/microsoft/windows-dev-box-setup-scripts)
 Scripts to simplify setting up a Windows developer box
@@ -1409,221 +717,646 @@ Scripts to simplify setting up a Windows developer box
 
 > 🤖 *Skripte zur automatisierten Einrichtung von Windows-Entwickler-PCs.*
 
-### [DriverAutomationTool](https://github.com/maurice-daly/DriverAutomationTool)
-Home of the Driver Automation Tool
+### [worktree-cli](https://github.com/johnlindquist/worktree-cli)
+Keine Beschreibung verfügbar
 
-**Details:** ⭐ 605 `PowerShell`
+**Details:** ⭐ 160 `TypeScript`
 
-> 🤖 *Automatisierungswerkzeug für die Treiberbereitstellung via SCCM und Intune.*
+> 🤖 *CLI-Tool zur vereinfachten Verwaltung von Git Worktrees.*
 
-### [FFU](https://github.com/rbalsleyMSFT/FFU)
-Using Full Flash Update files to speed up Windows Deployment
+### [LocalPorts](https://github.com/onderk-motion/LocalPorts)
+Keine Beschreibung verfügbar
 
-**Details:** ⭐ 505 `PowerShell`
+**Details:** ⭐ 99 `Swift`
 
-> 🤖 *Skripte zur Verwendung von Full Flash Update Dateien bei der Windows-Bereitstellung.*
+> 🤖 *Werkzeug zur Überwachung und Anzeige lokaler Netzwerk-Ports.*
 
-### [IntuneDeviceDetailsGUI](https://github.com/petripaavola/IntuneDeviceDetailsGUI)
-Intune Device Details GUI HTML v4.2 (New Updated!)
+### [Citrix](https://github.com/Deyda/Citrix)
+Focused on automation, optimization, and troubleshooting for Citrix environments — including Virtual Apps and Desktops, NetScaler, WEM, and FSLogix. Contains scripts and tools used in enterprise-scale deployments and field-tested consulting projects.
 
-**Details:** ⭐ 423 `PowerShell`
+**Details:** ⭐ 8 `PowerShell`
 
-> 🤖 *HTML-GUI zur detaillierten Anzeige von Intune-Geräteinformationen.*
+> 🤖 *Skripte zur Optimierung und Administration von Citrix-Umgebungen.*
 
-### [cmtraceopen](https://github.com/adamgell/cmtraceopen)
-Free, open-source CMTrace replacement for Windows log files: ConfigMgr/SCCM, Intune IME, and Autopilot ESP diagnostics, DSRegCmd triage, .evtx viewing, real-time tailing, and Windows error-code lookup. Windows, macOS, Linux.
+## 📂 KI-Agenten & Autonome Frameworks
 
-**Details:** ⭐ 336 `Rust` `cmtrace`, `intune`, `configmgr`, `dsregcmd`, `endpoint-management`
+### [openclaw](https://github.com/openclaw/openclaw)
+The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
-> 🤖 *Open-Source Log-Viewer für Windows, SCCM und Intune-Diagnose.*
+**Details:** ⭐ 396,490 `TypeScript` `ai`, `assistant`, `own-your-data`, `personal`, `crustacean`
 
-### [IntuneGet](https://github.com/ugurkocde/IntuneGet)
-Skip the manual packaging workflow and deploy Winget apps to Intune in seconds.
+> 🤖 *Plattformübergreifender autonomer KI-Assistent zur Ausführung komplexer Workflows.*
 
-**Details:** ⭐ 149 `TypeScript`
+### [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+DeepSeek Harness: Everything is a Plugin.
 
-> 🤖 *Tool zur schnellen Paketierung und Bereitstellung von Winget-Apps in Intune.*
+**Details:** ⭐ 297,775 `TypeScript` `cordis`, `dsh`, `dsh-plugin`, `ai-agents`
 
-### [Intuneomator](https://github.com/gilburns/Intuneomator)
-Swift based automated application management for Intune.
+> 🤖 *Plugin-basiertes Framework zur Erstellung und Steuerung von KI-Agenten.*
 
-**Details:** ⭐ 81 `Swift`
+### [hermes-agent](https://github.com/NousResearch/hermes-agent)
+The agent that grows with you
 
-> 🤖 *Automatisierte Anwendungsverwaltung und Paketierung für Intune auf macOS.*
+**Details:** ⭐ 274,693 `Python` `ai`, `ai-agent`, `ai-agents`, `llm`, `anthropic`
 
-### [IntuneDocumentation](https://github.com/ugurkocde/IntuneDocumentation)
-Generate professional, audit-ready documentation of your Microsoft Intune tenant in minutes. Sign in, pick what to document, export as PDF or Word. Runs entirely in your browser with read-only Graph permissions. Use the free hosted app or self-host with Docker.
+> 🤖 *Autonomes KI-Agenten-System für vielseitige interaktive Aufgaben.*
 
-**Details:** ⭐ 66 `TypeScript` `docker`, `documentation`, `entra`, `intune`, `microsoft-graph`
+### [claw-code](https://github.com/ultraworkers/claw-code)
+An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
 
-> 🤖 *Dokumentationsgenerator für Microsoft Intune Mandanten.*
+**Details:** ⭐ 194,275 `Rust`
 
-### [IntuneQL](https://github.com/ugurkocde/IntuneQL)
-Keyboard-driven terminal workspace for Intune administration. Query the Microsoft Graph API visually, browse 100+ built-in queries across 102 Intune resources, export as CSV/JSON/PowerShell/cURL, run remediation actions, and generate queries from natural language using local AI. Install from PowerShell Gallery with Install-Module IntuneQL.
+> 🤖 *Vollständig agentengeführtes System zur automatisierten Softwarewartung.*
 
-**Details:** ⭐ 34 `Go`
+### [agency-agents](https://github.com/msitarzewski/agency-agents)
+A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 
-> 🤖 *Terminal-Arbeitsumgebung zur Abfrage und Verwaltung von Intune-Ressourcen.*
+**Details:** ⭐ 176,986 `Shell`
 
-## 📂 System-Hardening & Sicherheits-Auditing
+> 🤖 *Sammlung spezialisierter KI-Agentenrollen für verschiedene Fachbereiche.*
 
-### [skills](https://github.com/remotion-dev/skills)
-Agent Skills
+### [goose](https://github.com/aaif-goose/goose)
+an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 
-**Details:** ⭐ 9,777 `TypeScript`
+**Details:** ⭐ 57,918 `Rust` `mcp`, `acp`, `ai`, `ai-agents`
 
-> 🤖 *Compliance-Guardrails für KI-Agenten zur Einhaltung von GDPR, NIS2 und ISO 27001.*
+> 🤖 *Erweiterbarer Open-Source-KI-Agent für Code-Ausführung und Aufgabenbearbeitung.*
 
-### [Harden-Windows-Security](https://github.com/HotCakeX/Harden-Windows-Security)
-Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation | Always up-to-date and works with the latest build of Windows | Provides tools and Guides for Personal, Enterprise, Government and Military security levels | SLSA Level 3 Compliant for Secure Development and Build Process | Apps Available on MS Store✨
+### [agent-browser](https://github.com/vercel-labs/agent-browser)
+Browser automation CLI for AI agents
 
-**Details:** ⭐ 4,916 `C#` `defender`, `firewall-configuration`, `harden`, `security`, `security-hardening`
+**Details:** ⭐ 56,578 `Rust`
 
-> 🤖 *Umfangreiches Toolkit zur Sicherheitshärtung von Windows-Betriebssystemen.*
+> 🤖 *CLI-Tool zur Browser-Automatisierung speziell für KI-Agenten.*
 
-### [macos_security](https://github.com/usnistgov/macos_security)
-macOS Security Compliance Project
+### [icm-architect](https://github.com/RinDig/icm-architect)
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
 
-**Details:** ⭐ 2,567 `YAML` `apple`, `macos`, `compliance`, `zsh`, `bash`
+**Details:** ⭐ 13,954 `Python`
 
-> 🤖 *Skripte und Ressourcen des macOS Security Compliance Projects.*
+> 🤖 *Framework zur Gestaltung von Prozess- und Agenten-Architekturen in ICM-Workspaces.*
 
-### [secureboot_objects](https://github.com/microsoft/secureboot_objects)
-Secure boot objects recommended by Microsoft.
+### [flock](https://github.com/whiteducksoftware/flock)
+🐤🐧 A declarative and highly modular Blackboard Multi Agent System  🐓 🦆
 
-**Details:** ⭐ 312 `Python`
+**Details:** ⭐ 130 `Python` `agent`, `agents`, `ai`, `artificial-intelligence`, `llm`
 
-> 🤖 *Empfohlene Secure Boot Objekte und Richtlinien von Microsoft.*
+> 🤖 *Deklaratives Multi-Agenten-System basierend auf der Blackboard-Architektur.*
 
-### [mergen](https://github.com/sametsazak/mergen)
-Mergen is an open-source, native macOS application for auditing and checking the security of your MacOS.
+### [arc42agentic](https://github.com/matthiasnissen/arc42agentic)
+Repository zu agentischen Workflows von arc42 Architekturdokumentation, insbesondere Review
 
-**Details:** ⭐ 253 `Swift` `audit`, `macos`, `macos-security`, `mactool`, `osx`
+**Details:** ⭐ 60 `Python` `agent-orchestration`, `agents`, `arc42`, `architecture`, `review`
 
-> 🤖 *Native macOS-Anwendung zum Auditing der System-Sicherheit.*
+> 🤖 *Agentische Workflows zur automatisierten Erstellung und Dokumentenprüfung nach arc42.*
 
-### [Hardening-Audit-Tool-AuditTAP](https://github.com/fbprogmbh/Hardening-Audit-Tool-AuditTAP)
-FBPro Audit Test Automation Package allows you to create compliance reports for your systems. The resulting HTML-reports provide a transparent overview of your devices' security configuration compared to international security standards and hardening guides.
+## 📂 Agenten-Orchestrierung & Laufzeitumgebungen
 
-**Details:** ⭐ 181 `PowerShell` `audit`, `compliance`, `cis`, `benchmark`, `iis`
+### [pi](https://github.com/earendil-works/pi)
+AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
-> 🤖 *Automatisierte Erstellung von Konformitätsberichten nach CIS-Benchmarks.*
+**Details:** ⭐ 127,835 `TypeScript`
 
-### [kspec](https://github.com/kopexa-grc/kspec)
-A modern, extensible framework for defining and enforcing security policies across your digital infrastructure.
+> 🤖 *Toolkit mit vereinheitlichter LLM-API, Agentenschleife und TUI/CLI.*
 
-**Details:** ⭐ 64 `Go` `automation`, `compliance`, `grc`, `grc-engineering`, `policy-as-code`
+### [paperclip](https://github.com/paperclipai/paperclip)
+The open-source app everyone uses to manage agents at work
 
-> 🤖 *Framework zur Definition und Durchsetzung von Policy-as-Code Sicherheitsregeln.*
+**Details:** ⭐ 123,190 `TypeScript` `agent-orchestration`, `agentic-ai`, `ai-agents`, `autonomous-agents`, `claude-code`
 
-### [vibeguard](https://github.com/majiayu000/vibeguard)
-Rust CLI with scoped review rules, native Bash and Git hooks, and installation diagnostics for Claude Code and Codex.
+> 🤖 *Verwaltungsoberfläche und Verzeichnis für den Unternehmenseinsatz von KI-Agenten.*
 
-**Details:** ⭐ 43 `Rust` `claude-code`, `code-quality`, `codex`, `developer-tools`, `guardrails`
+### [claude-code-router](https://github.com/musistudio/claude-code-router)
+One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.
 
-> 🤖 *CLI-Tool mit Sicherheits-Hooks und Guardrails für Agenten-Installationen.*
+**Details:** ⭐ 38,648 `TypeScript`
 
-### [HardeningAudit](https://github.com/TheTechBeast8/HardeningAudit)
-Deployment scripts and a simple reports for CIS benchmarks 
+> 🤖 *Steuerungsebene zum Routing, Kombinieren und Orchestrieren verschiedener Agentenmodelle.*
 
-**Details:** ⭐ 33 `PowerShell`
+### [happy](https://github.com/slopus/happy)
+Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
 
-> 🤖 *Skripte und Berichts-Tools für CIS-Security-Compliance-Audits.*
+**Details:** ⭐ 25,138 `Swift` `claude-code`, `claude-desktop`, `codex`, `codex-cli`, `hacktoberfest`
 
-## 📂 Developer-CLI, SDKs & APIs
+> 🤖 *Anwendung zur parallelen Orchestrierung von Claude, Codex und Grok.*
 
-### [cli](https://github.com/googleworkspace/cli)
- Community CLI for Google Workspace APIs.
+### [opcode](https://github.com/winfunc/opcode)
+A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.
 
-**Details:** ⭐ 32,821 `Rust` `google-workspace`, `agent-skills`, `ai-agent`, `automation`, `cli`
+**Details:** ⭐ 22,502 `TypeScript` `anthropic`, `anthropic-claude`, `claude`, `claude-4`, `claude-4-sonnet`
 
-> 🤖 *Kommandozeilen-Schnittstelle und Agenten-Skills für die Firecrawl-Web-API.*
+> 🤖 *GUI-App und Toolkit zur Sitzungs- und Hintergrundagenten-Verwaltung.*
 
-### [cli](https://github.com/googleworkspace/cli)
- Community CLI for Google Workspace APIs.
+### [oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim)
+Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
 
-**Details:** ⭐ 32,821 `Rust` `google-workspace`, `agent-skills`, `ai-agent`, `automation`, `cli`
+**Details:** ⭐ 10,612 `TypeScript` `opencode`
 
-> 🤖 *Community-CLI für den Zugriff auf Google Workspace APIs.*
+> 🤖 *Schlanke Suite zur Ausführung und Delegierung von Aufgaben in Multi-Agenten-Systemen.*
 
-### [rendergit](https://github.com/karpathy/rendergit)
-Render any git repo into a single static HTML page for humans or LLMs
+### [weft](https://github.com/WeaveMindAI/weft)
+A programming language for AI orchestrations
 
-**Details:** ⭐ 2,535 `Python`
+**Details:** ⭐ 2,114 `Rust`
 
-> 🤖 *Tool zum Rendering von Git-Repositories in einzelne HTML-Dateien.*
+> 🤖 *Programmiersprache zur Orchestrierung von KI-Workflows und Agenten.*
 
-### [Microsoft-Teams-Samples](https://github.com/OfficeDev/Microsoft-Teams-Samples)
-Welcome to the Microsoft Teams samples repository. Here you will find task-focused samples in C#, JavaScript and TypeScript to help you get started with the Microsoft Teams App!
+### [Lynkr](https://github.com/Fast-Editor/Lynkr)
+Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.
 
-**Details:** ⭐ 1,416
+**Details:** ⭐ 648 `JavaScript` `claude`, `claudecode`, `databricks`, `agents`, `ai`
 
-> 🤖 *Entwicklungsbeispiele für Microsoft Teams Apps und Bots.*
+> 🤖 *HTTP-Proxy und Router zur effizienten Steuerung der Claude-Code-CLI.*
+
+### [ade](https://github.com/codemcp/ade)
+Agentic development environment
+
+**Details:** ⭐ 6 `TypeScript`
+
+> 🤖 *Entwicklungsumgebung speziell für agentische Workflows.*
+
+### [neofusion.opencode](https://github.com/diegoulloao/neofusion.opencode)
+neofusion theme for opencode blending lava red and ice blue colors 🤖🔥
+
+**Details:** ⭐ 3 `colors`, `neofusion`, `opencode`, `scheme`, `terminal`
+
+> 🤖 *Visuelles Terminal-Theme für OpenCode-Agenten-Umgebungen.*
+
+## 📂 Spec-Driven Development & Architektur-Modellierung
+
+### [spec-kit](https://github.com/github/spec-kit)
+💫 Toolkit to help you get started with SDD or any other process!
+
+**Details:** ⭐ 156,328 `Python` `ai`, `copilot`, `development`, `engineering`, `prd`
+
+> 🤖 *Methodensammlung für Spec-Driven Development (SDD) und PRD-Erstellung.*
+
+### [OpenSpec](https://github.com/Fission-AI/OpenSpec)
+Spec-driven development (SDD) for AI coding assistants.
+
+**Details:** ⭐ 77,454 `TypeScript` `spec`, `ai`, `context-engineering`, `engineering`, `planning`
+
+> 🤖 *Framework zur Spezifikation von Softwareanforderungen für KI-Coding-Assistenten.*
+
+### [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+Breakthrough Method for Agile Ai Driven Development
+
+**Details:** ⭐ 57,053 `Python` `agile`, `ai`, `context-engineering`, `spec-driven-development`, `sdlc`
+
+> 🤖 *Agile Entwicklungsmethode auf Basis von Spezifikationen und Kontext-Engineering.*
+
+### [agent-os](https://github.com/buildermethods/agent-os)
+Agent OS is a system for injecting your codebase standards and writing better specs for spec-driven development.
+
+**Details:** ⭐ 5,705 `Shell`
+
+> 🤖 *System zur Einbettung von Codebase-Standards in automatische Spezifikationen.*
+
+### [spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp)
+A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.
+
+**Details:** ⭐ 4,304 `TypeScript`
+
+> 🤖 *MCP-Server für die Bereitstellung strukturierter SDD-Workflows.*
+
+### [design-os](https://github.com/buildermethods/design-os)
+The missing design process between your product idea and your codebase.
+
+**Details:** ⭐ 1,887 `TypeScript`
+
+> 🤖 *Strukturierter Prozess zur Überführung von Produktkonzepten in Spezifikationen.*
+
+### [speckit-companion](https://github.com/alfredoperez/speckit-companion)
+VS Code extension for spec-driven development — manage specs, workflows, and steering docs for AI CLI tools (Claude Code, Gemini CLI, Copilot CLI)
+
+**Details:** ⭐ 121 `HTML` `ai-tools`, `claude-code`, `developer-tools`, `spec-driven-development`, `typescript`
+
+> 🤖 *VS-Code-Erweiterung zur Verwaltung von Spezifikationen und AI-Steering-Dokumenten.*
+
+### [wardley-maps-mermaid](https://github.com/tractorjuice/wardley-maps-mermaid)
+Mirror of swardley/WARDLEY-MAP-REPOSITORY with each map rendered as Mermaid wardley-beta alongside the OWM source. 100% component/link retention, |Δε|=0.
+
+**Details:** ⭐ 72 `Mermaid`
+
+> 🤖 *Werkzeug zur Visualisierung strategischer Wardley Maps mittels Mermaid-Syntax.*
+
+### [Spec-Driven](https://github.com/LLM-Coding/Spec-Driven)
+Keine Beschreibung verfügbar
+
+**Details:** ⭐ 10
+
+> 🤖 *Ressourcen und Vorgaben für das spezifikationsgetriebene Entwickeln.*
+
+### [oi-architecture](https://github.com/ruKurz/oi-architecture)
+A conceptual architecture for how organizations transform data into knowledge, decisions, and action.
+
+**Details:** ⭐ 5 `TypeScript` `ai`, `architecture-framework`, `enterprise-architecture`, `knowledge-management`, `organizational-intelligence`
+
+> 🤖 *Architektur-Framework zur Transformation von Daten in organisatorisches Wissen.*
+
+## 📂 Model Context Protocol (MCP) Infrastruktur
+
+### [servers](https://github.com/modelcontextprotocol/servers)
+Model Context Protocol Reference Servers
+
+**Details:** ⭐ 93,021 `TypeScript`
+
+> 🤖 *Offizielle Referenz-Implementierungen für MCP-Server.*
+
+### [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)
+MCP server to provide Figma layout information to AI coding agents like Cursor
+
+**Details:** ⭐ 16,465 `TypeScript` `ai`, `cursor`, `figma`, `mcp`, `typescript`
+
+> 🤖 *MCP-Server zur Extraktion von Design- und Layoutdaten aus Figma.*
+
+### [mcpfs](https://github.com/openai/mcpfs)
+MCP Filesystem Tools
+
+**Details:** ⭐ 4,129 `Rust`
+
+> 🤖 *Dateisystem-Integrationen für das Model Context Protocol.*
+
+### [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp)
+The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents.
+
+**Details:** ⭐ 2,118 `TypeScript`
+
+> 🤖 *MCP-Server zur Einbindung von Azure DevOps Workflows in Agenten.*
+
+### [mcpc](https://github.com/apify/mcpc)
+The most compatible MCP CLI client. Supports: Tools, Resources, Prompts, Completions, Tasks, Skills, stdio and streamable HTTP, MCP versions 2024-10-07 through 2026-07-28, persistent sessions, OAuth 2.1 with DCR, CIMD, client credentials, and ID-JAG, OS keychain, --json for code mode, grep for tool discovery, proxy for AI sandboxes, x402, and more.
+
+**Details:** ⭐ 1,144 `TypeScript` `cli`, `mcp`, `mcp-client`, `shell`, `ai-agents`
+
+> 🤖 *Kommandozeilen-Client für die Kommunikation mit MCP-Servern.*
+
+### [mcp-mermaid](https://github.com/hustcc/mcp-mermaid)
+❤️ Generate mermaid diagram and chart with AI MCP dynamically.
+
+**Details:** ⭐ 657 `TypeScript` `mcp`, `mcp-server`, `mermaid`, `mermaidjs`
+
+> 🤖 *MCP-Server zur dynamischen Generierung von Mermaid-Diagrammen.*
+
+### [mcp-server-solidworks](https://github.com/eyfel/mcp-server-solidworks)
+ This MCP server integrates with SolidWorks API and structuring it into Claude-compatible context streams.
+
+**Details:** ⭐ 550 `Python`
+
+> 🤖 *MCP-Schnittstelle zur Anbindung von CAD-Modellen aus SolidWorks.*
+
+### [kicktipp-mcp](https://github.com/Cloudy261/kicktipp-mcp)
+MCP Server so your trusted LLM can access your Kicktipp and submit tips.
+
+**Details:** ⭐ 3 `Python`
+
+> 🤖 *MCP-Server zur Bereitstellung von Kicktipp-Daten an LLMs.*
+
+### [linkedin-mcp-server](https://github.com/Jing-yilin/linkedin-mcp-server)
+Keine Beschreibung verfügbar
+
+**Details:** ⭐ 2 `TypeScript`
+
+> 🤖 *MCP-Server-Schnittstelle für Daten-Interaktionen mit LinkedIn.*
+
+### [churchtools-mcp](https://github.com/integrenns-ae/churchtools-mcp)
+MCP server for the ChurchTools API — runs locally via npx (stdio) or as a Streamable HTTP service. Fork of samuelspagl/ct-mcp adding stdio/npx.
+
+**Details:** ⭐ 1 `TypeScript` `church-management`, `churchtools`, `claude`, `mcp`, `model-context-protocol`
+
+> 🤖 *MCP-Server für den Zugriff auf ChurchTools-Datenbanken.*
+
+## 📂 LLM-Inferenz, RAG & Ausführungs-Engines
+
+### [colibri](https://github.com/JustVugg/colibri)
+A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
+
+**Details:** ⭐ 57,260 `C`
+
+> 🤖 *Hierarchische Inferenz-Engine für Mixture-of-Experts-Modelle.*
+
+### [airllm](https://github.com/lyogavin/airllm)
+AirLLM 2.8T LLM inference with single 4GB GPU
+
+**Details:** ⭐ 44,488 `Jupyter Notebook` `chinese-nlp`, `finetune`, `generative-ai`, `instruct-gpt`, `instruction-set`
+
+> 🤖 *Inferenz-Engine zur Ausführung riesiger Sprachmodelle auf begrenzter GPU-Hardware.*
+
+### [llmfit](https://github.com/AlexsJones/llmfit)
+Hundreds of models & providers. One command to find what runs on your hardware.
+
+**Details:** ⭐ 41,691 `Rust` `llm`, `skill`, `localai`, `gguf`, `mlx`
+
+> 🤖 *Tool zur Ermittlung der Ausführbarkeit von LLMs auf lokaler Hardware.*
+
+### [RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)
+This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.
+
+**Details:** ⭐ 30,780 `Jupyter Notebook` `rag`, `tutorials`, `langchain`, `llama-index`, `llms`
+
+> 🤖 *Sammlung fortgeschrittener Techniken für Retrieval-Augmented Generation.*
+
+### [toon](https://github.com/toon-format/toon)
+🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.
+
+**Details:** ⭐ 25,738 `TypeScript` `data-format`, `llm`, `serialization`, `tokenization`
+
+> 🤖 *Token-optimiertes Format zur effizienten Daten-Serialisierung für LLMs.*
+
+### [mesh-llm](https://github.com/Mesh-LLM/mesh-llm)
+Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.
+
+**Details:** ⭐ 4,388 `Rust` `agents`, `ai`, `decentralized`, `distributed`, `llm`
+
+> 🤖 *Verteiltes Netzwerk zur gemeinsamen Nutzung von LLM-Rechenleistung.*
+
+### [TensorFold](https://github.com/ashhart/TensorFold)
+LLM Inference Engine for Metal, CUDA and Vulkan.
+
+**Details:** ⭐ 2,809 `Zig` `ai`, `ai-tools`, `llm`, `llm-inference`, `llm-tools`
+
+> 🤖 *Hardware-optimierte Inferenz-Engine für Metal, CUDA und Vulkan.*
+
+### [vllm-turboquant](https://github.com/mitkox/vllm-turboquant)
+vLLM TurboQuant
+
+**Details:** ⭐ 617 `Python`
+
+> 🤖 *Erweiterung zur optimierten Quantisierung und Inferenz in vLLM.*
+
+### [neps](https://github.com/automl/neps)
+Neural Pipeline Search (NePS): Helps deep learning experts find the best neural pipeline.
+
+**Details:** ⭐ 89 `Python` `deep-learning`, `hyperparameter-optimization`, `neural-architecture-search`, `neural-pipeline-search`, `automl`
+
+> 🤖 *Optimierungssystem für neuronale Pipeline-Strukturen und Hyperparameter.*
+
+### [rag-template](https://github.com/stackitcloud/rag-template)
+Template for AI chatbots & document management using Retrieval-Augmented Generation with vector search and FastAPI.
+
+**Details:** ⭐ 88 `Python` `ai`, `fastapi`, `llm`, `ollama`, `python`
+
+> 🤖 *Vorlage für KI-Chatbots auf Basis von Vector Search und RAG.*
+
+## 📂 Anwendungs-KI, Gedächtnis & Interaktion
+
+### [nanochat](https://github.com/karpathy/nanochat)
+The best ChatGPT that $100 can buy.
+
+**Details:** ⭐ 61,427 `Python`
+
+> 🤖 *Leichte Benutzeroberfläche für Konversationen mit Sprachmodellen.*
+
+### [mempalace](https://github.com/MemPalace/mempalace)
+The best-benchmarked open-source AI memory system. And it's free.
+
+**Details:** ⭐ 61,043 `Python` `ai`, `chromadb`, `llm`, `mcp`, `memory`
+
+> 🤖 *Persistentes Gedächtnissystem für Kontextverwaltung in KI-Anwendungen.*
+
+### [awesome-agentic-patterns](https://github.com/nibzard/awesome-agentic-patterns)
+A curated catalogue of awesome agentic AI patterns
+
+**Details:** ⭐ 5,132 `HTML`
+
+> 🤖 *Katalog erprobter Entwurfsmuster für agentische KI-Systeme.*
+
+### [awesome-gpt-store](https://github.com/devisasari/awesome-gpt-store)
+A curated list of awesome GPTs in the GPT Store
+
+**Details:** ⭐ 2,116 `ai`, `awesome`, `awesome-list`, `chatgpt`, `gpt`
+
+> 🤖 *Sammlung nützlicher GPT-Konfigurationen aus dem GPT Store.*
+
+### [claude-artifact-runner](https://github.com/claudio-silva/claude-artifact-runner)
+From Claude Artifact to deployable React app — in seconds!
+
+**Details:** ⭐ 592 `TypeScript` `ai`, `artifacts`, `boilerplate`, `claude`, `react`
+
+> 🤖 *Laufzeitumgebung zur Umwandlung von Claude-Artifacts in React-Apps.*
 
 ### [agent-cli](https://github.com/basnijholt/agent-cli)
 Local transcription, agentic coding worktree management, RAG and memory proxies, TTS and STT servers with smart memory management, MacOS App (OSS Wisprflow), and more!
 
 **Details:** ⭐ 242 `Python`
 
-> 🤖 *CLI für lokale Transkription, RAG-Proxies und Worktree-Management.*
+> 🤖 *Verwaltungs-CLI für lokale Transkription, Memory-Proxies und TTS/STT.*
 
-### [cmd](https://github.com/merill/cmd)
-Repository hosting site for cmd.ms
+### [sketch2prompt](https://github.com/jmassengille/sketch2prompt)
+sketch2prompt is meant to promote better system design, security, and code quality in a way that does not hijack creativity from the builder
 
-**Details:** ⭐ 197 `JavaScript`
+**Details:** ⭐ 53 `TypeScript` `ai-tools`, `developer-tools`, `vibecoding`
 
-> 🤖 *Repository für die Verknüpfungsplattform cmd.ms.*
+> 🤖 *System zur Erstellung von Prompts aus Entwürfen unter Berücksichtigung von Code-Qualität.*
 
-### [worktree-cli](https://github.com/johnlindquist/worktree-cli)
-Keine Beschreibung verfügbar
+### [claude-certified-architect](https://github.com/mrKindly/claude-certified-architect)
+Claude Certified Architect: Exam Prep & Practice Questions A comprehensive collection of practice questions and detailed answers designed for professionals preparing for the Claude Certified Architect certification. This repository covers core architectural patterns, Anthropic’s model capabilities, and implementation best practices.
 
-**Details:** ⭐ 160 `TypeScript`
+**Details:** ⭐ 22
 
-> 🤖 *Kommandozeilen-Werkzeug zur Verwaltung von Git Worktrees.*
+> 🤖 *Vorbereitungsmaterialien und Übungsfragen zur Zertifizierung als Claude Architect.*
 
-### [productivity](https://github.com/friedrith/productivity)
-Scripts and commands to improve productivity
+### [ai-translator](https://github.com/claudio-silva/ai-translator)
+A web application that translates text of any length, using multiple AI models.
 
-**Details:** ⭐ 21 `Shell` `hacktoberfest`
+**Details:** ⭐ 6 `TypeScript` `ai`, `translation`
 
-> 🤖 *Skriptsammlung zur Automatisierung alltäglicher Entwickleraufgaben.*
+> 🤖 *Webanwendung zur Übersetzung langer Texte mittels diverser KI-Modelle.*
 
-### [OfficeDev-Samples](https://github.com/dream-365/OfficeDev-Samples)
-Office addins development
+### [MrAnderson](https://github.com/bazn/MrAnderson)
+Rasa Chatbot with Matrix42 integration
 
-**Details:** ⭐ 14
+**Details:** ⭐ 1 `Python`
 
-> 🤖 *Codebeispiele zur Entwicklung von Office-Add-Ins.*
+> 🤖 *Rasa-basierter Chatbot mit Integration in Matrix42 IT Service Management.*
 
-## 📂 Spiele, Emulation & Unterhaltung
+## 📂 Cybersecurity, Pentesting & Security Audit
+
+### [strix](https://github.com/usestrix/strix)
+Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+
+**Details:** ⭐ 81,262 `Python` `agents`, `artificial-intelligence`, `cybersecurity`, `penetration-testing`, `ai-penetration-testing`
+
+> 🤖 *Automatisierte Pentesting-Lösung zur Identifikation von Anwendungs-Schwachstellen.*
+
+### [CyberChef](https://github.com/gchq/CyberChef)
+The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis
+
+**Details:** ⭐ 36,802 `JavaScript` `data-analysis`, `data-manipulation`, `encryption`, `encoding`, `compression`
+
+> 🤖 *Web-Werkzeug für Kodierung, Verschlüsselung, Komprimierung und Datenanalyse.*
+
+### [awesome-honeypots](https://github.com/paralax/awesome-honeypots)
+an awesome list of honeypot resources
+
+**Details:** ⭐ 10,748 `Python` `honeypot`, `awesome-list`, `awesome`, `list`, `honeyd`
+
+> 🤖 *Kuratierte Liste von Honeypot-Software und Sicherheits-Ressourcen.*
+
+### [awesome-infosec](https://github.com/onlurking/awesome-infosec)
+ A curated list of awesome infosec courses and training resources.
+
+**Details:** ⭐ 5,821 `infosec`, `pentest`, `courses`, `penetration-testing`, `security-professionals`
+
+> 🤖 *Sammlung von Schulungen, Kursen und Laboren imbereich Informationssicherheit.*
+
+### [ROADtools](https://github.com/dirkjanm/ROADtools)
+A collection of Azure AD/Entra tools for offensive and defensive security purposes
+
+**Details:** ⭐ 2,817 `Python` `azure-active-directory`, `azuread`, `microsoft-graph`, `python`
+
+> 🤖 *Framework zur Analyse und Sicherheitsbewertung von Azure AD / Entra ID.*
+
+### [mergen](https://github.com/sametsazak/mergen)
+Mergen is an open-source, native macOS application for auditing and checking the security of your MacOS.
+
+**Details:** ⭐ 253 `Swift` `audit`, `macos`, `macos-security`, `mactool`, `osx`
+
+> 🤖 *Sicherheits-Audit-Tool speziell für macOS-Betriebssysteme.*
+
+### [Hardening-Audit-Tool-AuditTAP](https://github.com/fbprogmbh/Hardening-Audit-Tool-AuditTAP)
+FBPro Audit Test Automation Package allows you to create compliance reports for your systems. The resulting HTML-reports provide a transparent overview of your devices' security configuration compared to international security standards and hardening guides.
+
+**Details:** ⭐ 181 `PowerShell` `audit`, `compliance`, `cis`, `benchmark`, `iis`
+
+> 🤖 *Automatisierte Erstellung von Sicherheits-Compliance-Berichten.*
+
+### [DCSecurityOperations](https://github.com/DanielChronlund/DCSecurityOperations)
+A collection of Microsoft Sentinel workbooks and analytics rules.
+
+**Details:** ⭐ 110
+
+> 🤖 *Analyseregeln und Workbooks für Microsoft Sentinel Security Operations.*
+
+### [secrets_find0r](https://github.com/BenjaminIheukumere/secrets_find0r)
+Secrets Find0r is a multithreaded SMB share crawler that hunts for exposed credentials and secrets across Windows networks. It enumerates shares, recursively scans files with regex/keyword rules, highlights matched tokens on screen, and exports clean ASCII tables. Supports DOCX/PDF/legacy Office and depth limits.
+
+**Details:** ⭐ 72 `Python` `active-directory`, `authorized-testing`, `blue-team`, `credential-discovery`, `credential-exposure`
+
+> 🤖 *Multithreaded Crawler zur Erkennung exponierter Zugangsdaten in SMB-Freigaben.*
+
+### [hijack-agentic-ai](https://github.com/nmeisenzahl/hijack-agentic-ai)
+Showcasing how to hijack agentic AI using real‑world vulnerabilities
+
+**Details:** ⭐ 15 `Python`
+
+> 🤖 *Demonstration von Sicherheitslücken und Hijacking-Vektoren in KI-Agenten.*
+
+## 📂 Intune & Endpoint Management
+
+### [DriverAutomationTool](https://github.com/maurice-daly/DriverAutomationTool)
+Home of the Driver Automation Tool
+
+**Details:** ⭐ 605 `PowerShell`
+
+> 🤖 *Automatisierte Bereitstellung von Treibern in ConfigMgr und MDM.*
+
+### [FFU](https://github.com/rbalsleyMSFT/FFU)
+Using Full Flash Update files to speed up Windows Deployment
+
+**Details:** ⭐ 506 `PowerShell`
+
+> 🤖 *Verfahren zur Beschleunigung der Windows-Betriebssystem-Bereitstellung via Full Flash Update.*
+
+### [IntuneDeviceDetailsGUI](https://github.com/petripaavola/IntuneDeviceDetailsGUI)
+Intune Device Details GUI HTML v4.2 (New Updated!)
+
+**Details:** ⭐ 423 `PowerShell`
+
+> 🤖 *Grafische Oberfläche zur Detailanzeige von Intune-verwalteten Geräten.*
+
+### [cmtraceopen](https://github.com/adamgell/cmtraceopen)
+Free, open-source CMTrace replacement for Windows log files: ConfigMgr/SCCM, Intune IME, and Autopilot ESP diagnostics, DSRegCmd triage, .evtx viewing, real-time tailing, and Windows error-code lookup. Windows, macOS, Linux.
+
+**Details:** ⭐ 336 `Rust` `cmtrace`, `intune`, `configmgr`, `dsregcmd`, `endpoint-management`
+
+> 🤖 *Open-Source-Logviewer für Systemmanagement (ConfigMgr, Intune, Autopilot).*
+
+### [IntuneGet](https://github.com/ugurkocde/IntuneGet)
+Skip the manual packaging workflow and deploy Winget apps to Intune in seconds.
+
+**Details:** ⭐ 149 `TypeScript`
+
+> 🤖 *Tool zum schnellen Paketieren und Bereitstellen von Winget-Apps in Intune.*
+
+### [Intuneomator](https://github.com/gilburns/Intuneomator)
+Swift based automated application management for Intune.
+
+**Details:** ⭐ 81 `Swift`
+
+> 🤖 *Automatisierte Anwendungsverwaltung und -bereitstellung für macOS in Intune.*
+
+### [IntuneDocumentation](https://github.com/ugurkocde/IntuneDocumentation)
+Generate professional, audit-ready documentation of your Microsoft Intune tenant in minutes. Sign in, pick what to document, export as PDF or Word. Runs entirely in your browser with read-only Graph permissions. Use the free hosted app or self-host with Docker.
+
+**Details:** ⭐ 66 `TypeScript` `docker`, `documentation`, `entra`, `intune`, `microsoft-graph`
+
+> 🤖 *Automatische Generierung von Mandanten-Dokumentationen für Microsoft Intune.*
+
+### [Highwind](https://github.com/chlaplan/Highwind)
+Troubleshooting MDE Workstations
+
+**Details:** ⭐ 52
+
+> 🤖 *Troubleshooting-Werkzeug für Microsoft Defender for Endpoint Workstations.*
+
+### [About_my_device](https://github.com/damienvanrobaeys/About_my_device)
+About my device: A systray tool for that displays device information and run action like send logs or sync device
+
+**Details:** ⭐ 39 `PowerShell`
+
+> 🤖 *System-Tray-Tool zur Anzeige von Gerätestatus und Durchführung von Sync-Aktionen.*
+
+### [IntuneQL](https://github.com/ugurkocde/IntuneQL)
+Keyboard-driven terminal workspace for Intune administration. Query the Microsoft Graph API visually, browse 100+ built-in queries across 102 Intune resources, export as CSV/JSON/PowerShell/cURL, run remediation actions, and generate queries from natural language using local AI. Install from PowerShell Gallery with Install-Module IntuneQL.
+
+**Details:** ⭐ 34 `Go`
+
+> 🤖 *Terminal-Arbeitsumgebung zur visuellen Abfrage der Intune Graph API.*
+
+## 📂 Unterhaltung, Medien & Games
 
 ### [xbmc](https://github.com/xbmc/xbmc)
 Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.
 
-**Details:** ⭐ 21,645 `C++` `kodi`, `home-theater`, `media-center`, `multimedia`, `c-plus-plus`
+**Details:** ⭐ 21,647 `C++` `kodi`, `home-theater`, `media-center`, `multimedia`, `c-plus-plus`
 
-> 🤖 *Kodi Open-Source Home Theater und Media Center Software.*
+> 🤖 *Kodi Open-Source-Mediencenter und Home-Theater-Software.*
 
 ### [OpenEmu](https://github.com/OpenEmu/OpenEmu)
 🕹 Retro video game emulation for macOS
 
-**Details:** ⭐ 17,903 `Swift` `openemu`, `objective-c`, `macos`, `emulation`, `emulator`
+**Details:** ⭐ 17,904 `Swift` `openemu`, `objective-c`, `macos`, `emulation`, `emulator`
 
-> 🤖 *Retro-Videospiel-Emulationsumgebung für macOS.*
+> 🤖 *Retro-Videospiel-Emulator-Oberfläche für macOS.*
 
 ### [openage](https://github.com/SFTtech/openage)
 Clone of the Age of Empires II engine 🚀 
 
-**Details:** ⭐ 14,698 `Python` `game`, `engine`, `python`, `c-plus-plus`, `qt`
+**Details:** ⭐ 14,700 `Python` `game`, `engine`, `python`, `c-plus-plus`, `qt`
 
-> 🤖 *Open-Source-Nachbau der Age of Empires II Engine.*
+> 🤖 *Open-Source-Klon der Age of Empires II Spiel-Engine.*
+
+### [eol-dr](https://github.com/potatoqualitee/eol-dr)
+🕊️ A crowd-sourced guide to help techs help their non-tech spouses / partners / parents / kids when we are at the end-of-life
+
+**Details:** ⭐ 5,331 `disaster-response`, `disaster-management`
+
+> 🤖 *Community-Ratgeber zur Nachlassverwaltung digitaler Konten.*
 
 ### [gen1recomp](https://github.com/bryanthaboi/gen1recomp)
 Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke
 
-**Details:** ⭐ 4,296 `Lua`
+**Details:** ⭐ 4,298 `Lua`
 
-> 🤖 *Recreation der Pokémon-Spiele der Generationen 1–3 in Lua/LÖVE2D.*
+> 🤖 *Native Neuimplementierung klassischer Pokémon-Spiele in Lua.*
+
+### [betterbahn](https://github.com/BetterBahn/betterbahn)
+BetterBahn is an open-source project that aims to improve the train travel experience in germany. The current focus is on split-ticketing. However, further functions are planned to follow in the future.
+
+**Details:** ⭐ 2,553 `TypeScript` `deutsche-bahn`, `open-source`, `railway`
+
+> 🤖 *Open-Source-Projekt zur Optimierung von Bahnreisen und Ticketings.*
 
 ### [ra-port](https://github.com/dk8827/ra-port)
 Unofficial working port of Command & Conquer: Red Alert running natively on iOS, Android, Linux and macOS. SDL2 video/audio/input. No game assets included.
@@ -1637,95 +1370,376 @@ A modern reimplementation of the Warcraft III engine.
 
 **Details:** ⭐ 70 `TypeScript`
 
-> 🤖 *Moderne Re-Implementierung der Warcraft III Game-Engine.*
+> 🤖 *Modernisierte Open-Source-Reimplementierung der Warcraft III Engine.*
+
+### [productivity](https://github.com/friedrith/productivity)
+Scripts and commands to improve productivity
+
+**Details:** ⭐ 21 `Shell` `hacktoberfest`
+
+> 🤖 *Skriptsammlung zur Steigerung der persönlichen Produktivität.*
 
 ### [grenzgenial](https://github.com/falkebert/grenzgenial)
 I couldn't find the geography game I wanted, so I decided to build it myself.
 
 **Details:** ⭐ 1 `HTML`
 
-> 🤖 *Eigenentwickeltes Geographie-Quizspiel im Browser.*
+> 🤖 *Eigenentwickeltes Browser-Geografie-Spiel.*
 
-## 📂 Offensive Security & Schwachstellen-Analyse
+## 📂 Microsoft Entra ID, Active Directory & Identity
 
-### [rea](https://github.com/morluto/rea)
-Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+### [kanidm](https://github.com/kanidm/kanidm)
+Kanidm: A simple, secure, and fast identity management platform
 
-**Details:** ⭐ 504,335 `TypeScript` `cli`, `mcp`, `agent-skills`, `dsh-plugin`, `claude-code`
+**Details:** ⭐ 5,698 `Rust` `identity`, `identity-management`, `idm`, `rust`, `security`
 
-> 🤖 *Reverse-Engineering- und Dekompilierungs-Framework.*
+> 🤖 *Identity-Management-Plattform mit Unterstützung für OAuth2, OIDC und WebAuthn.*
 
-### [strix](https://github.com/usestrix/strix)
-Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+### [Public-AD-Scripts](https://github.com/zjorz/Public-AD-Scripts)
+AD Scripts
 
-**Details:** ⭐ 81,088 `Python` `agents`, `artificial-intelligence`, `cybersecurity`, `penetration-testing`, `ai-penetration-testing`
+**Details:** ⭐ 496 `PowerShell`
 
-> 🤖 *Automatisierte KI-Penetrationstest-Plattform zur Sicherheitsanalyse.*
+> 🤖 *Sammlung administrativer PowerShell-Skripte für Active Directory.*
 
-### [DCSecurityOperations](https://github.com/DanielChronlund/DCSecurityOperations)
-A collection of Microsoft Sentinel workbooks and analytics rules.
+### [ActiveDirectoryTierModel](https://github.com/microsoft/ActiveDirectoryTierModel)
+Deployment of an Active Directory Tier Model structure to support Tier 0, Tier 1, and Tier 2 objects.
 
-**Details:** ⭐ 110
+**Details:** ⭐ 428 `PowerShell`
 
-> 🤖 *Microsoft Sentinel Workbooks und Analyseregeln für Security Operations.*
+> 🤖 *Implementierung von administrativem Tierschutz im Active Directory.*
 
-### [secrets_find0r](https://github.com/BenjaminIheukumere/secrets_find0r)
-Secrets Find0r is a multithreaded SMB share crawler that hunts for exposed credentials and secrets across Windows networks. It enumerates shares, recursively scans files with regex/keyword rules, highlights matched tokens on screen, and exports clean ASCII tables. Supports DOCX/PDF/legacy Office and depth limits.
+### [azuread](https://github.com/msandbu/azuread)
+Keine Beschreibung verfügbar
 
-**Details:** ⭐ 72 `Python` `active-directory`, `authorized-testing`, `blue-team`, `credential-discovery`, `credential-exposure`
+**Details:** ⭐ 200
 
-> 🤖 *Multithreaded SMB-Share-Scanner zum Aufspüren exposierter Zugangsdaten.*
+> 🤖 *Ressourcen und Vorlagen zur Verwaltung von Azure Active Directory.*
+
+### [entra-ca-insight](https://github.com/emiliensocchi/entra-ca-insight)
+Discover gaps in Entra Conditional Access policies before attackers do
+
+**Details:** ⭐ 140 `Python`
+
+> 🤖 *Analyse-Tool zur Aufdeckung von Lücken in Entra Conditional Access Richtlinien.*
+
+### [SimpleLapsGui](https://github.com/htcfreek/SimpleLapsGui)
+A simple and fast GUI for Microsoft LAPS (legacy) and Windows LAPS. With this tool you can query passwords and change the expiration timestamp.
+
+**Details:** ⭐ 83 `PowerShell` `laps`, `microsoft`, `windows`, `passwords`, `active-directory`
+
+> 🤖 *Grafische Oberfläche zur Abfrage und Verwaltung von Windows LAPS Passwörtern.*
+
+### [Entra-Tiering-Security-Model](https://github.com/workoho/Entra-Tiering-Security-Model)
+Implement a powerful Tiering Security Model in Microsoft Entra for your Cloud Administrator identities using Azure Automation.
+
+**Details:** ⭐ 62 `PowerShell` `cloud-administration`, `cybersecurity`, `enterprise-architecture`, `enterprise-security`, `microsoft-365-fundamentals`
+
+> 🤖 *Sicherheits-Tiering-Modell für administrative Identitäten in Entra ID.*
+
+### [PK-AADAppReg](https://github.com/Semperis/PK-AADAppReg)
+Keine Beschreibung verfügbar
+
+**Details:** ⭐ 51 `PowerShell`
+
+> 🤖 *Skripte zur Automatisierung von Entra ID / Azure AD App-Registrierungen.*
+
+### [WHfBChecks](https://github.com/onpremcloudguy/WHfBChecks)
+A group of PowerShell scripts to check that your environment is ready for Windows Hello for Business - Hybrid Key Trust
+
+**Details:** ⭐ 26 `PowerShell`
+
+> 🤖 *Überprüfungsskripte für Windows Hello for Business Hybridszenarien.*
+
+## 📂 macOS System- & Flottenverwaltung
+
+### [Ice](https://github.com/jordanbaird/Ice)
+Powerful menu bar manager for macOS
+
+**Details:** ⭐ 30,268 `Swift` `macos`, `menubar`, `statusbar`, `swift`, `swiftui`
+
+> 🤖 *Menüleisten-Manager zur Strukturierung von Status-Icons unter macOS.*
+
+### [munki](https://github.com/munki/munki)
+Managed software installation for macOS —
+
+**Details:** ⭐ 3,495 `Swift`
+
+> 🤖 *System zur verwalteten Softwareverteilung auf macOS.*
+
+### [macos_security](https://github.com/usnistgov/macos_security)
+macOS Security Compliance Project
+
+**Details:** ⭐ 2,568 `YAML` `apple`, `macos`, `compliance`, `zsh`, `bash`
+
+> 🤖 *Ressourcen zur Konfiguration der macOS-Sicherheits-Compliance.*
+
+### [SupportApp](https://github.com/root3nl/SupportApp)
+The Support App is developed by Root3, specialized in managing Apple devices. Root3 offers consultancy and support for organizations to get the most out of their Apple devices and is based in The Netherlands (Halfweg).
+
+**Details:** ⭐ 803 `Swift`
+
+> 🤖 *Enterprise-Helpdesk-Anwendung für macOS-Endgeräte.*
+
+### [frames-cli](https://github.com/viticci/frames-cli)
+Frame screenshots and screen recordings taken on Apple devices with official product bezels.
+
+**Details:** ⭐ 525 `Python`
+
+> 🤖 *Kommandozeilen-Tool zur Einbettung von Screen-Captures in Apple-Geräterahmen.*
+
+### [SupportCompanion](https://github.com/macadmins/SupportCompanion)
+Self-service, device health and compliance for managed Macs. Works with Munki, Jamf Pro, Intune and Fleet.
+
+**Details:** ⭐ 194 `Swift` `fleetdm`, `helpdesk`, `intune`, `it-support`, `jamf`
+
+> 🤖 *Self-Service und Gerätestatus-Tool für verwaltete macOS-Clients.*
+
+### [List-of-modern-Quick-Look-extensions](https://github.com/Oil3/List-of-modern-Quick-Look-extensions)
+List of modern .appex-based Quick Look Previewer extensions compatible with macOS 15 Sequoia and beyond. No deprecated quicklook qlgenerators.
+
+**Details:** ⭐ 88
+
+> 🤖 *Übersicht von Dateivorschau-Erweiterungen für macOS.*
+
+### [createicns](https://github.com/jordanbaird/createicns)
+Create 'icns' and 'iconset' files from standard images
+
+**Details:** ⭐ 56 `Swift` `icns`, `icon`, `command-line`, `command-line-tool`, `swift`
+
+> 🤖 *CLI-Tool zur Erstellung von macOS Icon-Dateien (.icns).*
+
+### [shortcut-agent-skill](https://github.com/owgit/shortcut-agent-skill)
+Generate Apple Shortcuts from natural language using Claude Code. Describe any automation and get a signed .shortcut file for iPhone, iPad & Mac. 427+ supported actions.
+
+**Details:** ⭐ 21 `Python` `ai-automation`, `apple-shortcuts`, `claude-code`, `claude-code-skill`, `ios-automation`
+
+> 🤖 *Skill zur Generierung von Apple Shortcuts aus natürlicher Sprache.*
+
+## 📂 Workflow-Automatisierung & PaaS-Deployment
+
+### [n8n](https://github.com/n8n-io/n8n)
+Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+**Details:** ⭐ 214,732 `TypeScript` `automation`, `ipaas`, `n8n`, `workflow`, `typescript`
+
+> 🤖 *Plattform für visuelle Workflow-Automatisierung mit KI-Integrationen.*
+
+### [coolify](https://github.com/coollabsio/coolify)
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
+
+**Details:** ⭐ 68,483 `PHP` `nodejs`, `mysql`, `php`, `docker`, `self-hosting`
+
+> 🤖 *Self-Hosted PaaS zur einfachen Bereitstellung von Apps und Datenbanken.*
+
+### [cli](https://github.com/googleworkspace/cli)
+ Community CLI for Google Workspace APIs.
+
+**Details:** ⭐ 32,843 `Rust` `google-workspace`, `agent-skills`, `ai-agent`, `automation`, `cli`
+
+> 🤖 *Community-CLI zur Automatisierung von Google Workspace APIs.*
+
+### [vercel](https://github.com/vercel/vercel)
+Develop. Preview. Ship.
+
+**Details:** ⭐ 16,788 `TypeScript` `cli`, `command`, `vercel`, `cloud`, `hosting`
+
+> 🤖 *CLI und Plattform-Werkzeuge für Cloud-Deployment und Hosting.*
+
+### [rundeck](https://github.com/rundeck/rundeck)
+Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts
+
+**Details:** ⭐ 6,400 `Groovy` `rundeck`, `devops`, `deployment`, `scheduler`, `automation`
+
+> 🤖 *Plattform für Runbook-Automatisierung und Self-Service Operations.*
+
+### [poltergeist](https://github.com/steipete/poltergeist)
+The ghost that keeps your builds fresh - Universal hot reload, file watcher and build automation for any language.
+
+**Details:** ⭐ 451 `TypeScript` `automation`, `build`, `filewatcher`
+
+> 🤖 *Tool zur Automatisierung von Builds und Dateiveränderungs-Überwachung.*
+
+### [PowerShell-Docker](https://github.com/PowerShell/PowerShell-Docker)
+Repository for building PowerShell Docker images
+
+**Details:** ⭐ 448 `Dockerfile` `hacktoberfest`
+
+> 🤖 *Repository zur Erstellung von PowerShell-Docker-Container-Images.*
+
+### [zero](https://github.com/shipzero/zero)
+Deploy containers to your own server with one command. Automatic TLS, zero-downtime, no config.
+
+**Details:** ⭐ 97 `TypeScript` `deploy`, `deployment`, `docker`, `flyio`, `heroku`
+
+> 🤖 *Deployment-Tool zur schnellen Container-Bereitstellung auf eigenen Servern.*
+
+### [n8n-crypto-workflows](https://github.com/bicced/n8n-crypto-workflows)
+n8n crypto/web3 workflow templates: Solana, Ethereum, Binance Smart Chain, Base, EVM, DeFi, bots, alerts
+
+**Details:** ⭐ 38 `automation`, `crypto`, `defi`, `ethereum`, `evm`
+
+> 🤖 *Vorlagen für n8n-Automatisierungen im Bereich Web3 und Kryptowährungen.*
+
+## 📂 System-Hardening & Governance-Compliance
+
+### [skills](https://github.com/remotion-dev/skills)
+Agent Skills
+
+**Details:** ⭐ 9,837 `TypeScript`
+
+> 🤖 *Erzwingung von EU-Compliance-Regeln (NIS2, DSGVO, ISO 27001) für Agenten.*
+
+### [Harden-Windows-Security](https://github.com/HotCakeX/Harden-Windows-Security)
+Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation | Always up-to-date and works with the latest build of Windows | Provides tools and Guides for Personal, Enterprise, Government and Military security levels | SLSA Level 3 Compliant for Secure Development and Build Process | Apps Available on MS Store✨
+
+**Details:** ⭐ 4,918 `C#` `defender`, `firewall-configuration`, `harden`, `security`, `security-hardening`
+
+> 🤖 *Skripte zur konformen Sicherheits-Härtung von Windows-Betriebssystemen.*
+
+### [secureboot_objects](https://github.com/microsoft/secureboot_objects)
+Secure boot objects recommended by Microsoft.
+
+**Details:** ⭐ 312 `Python`
+
+> 🤖 *Empfohlene Datenbank-Objektlisten für Windows Secure Boot.*
+
+### [free-privacy-notice](https://github.com/juro-privacy/free-privacy-notice)
+Open source privacy notice design patterns.
+
+**Details:** ⭐ 174 `HTML` `privacy-notice`, `icons`, `legal-documents`
+
+> 🤖 *Muster und Vorlagen für rechtssichere Datenschutzerklärungen.*
+
+### [kspec](https://github.com/kopexa-grc/kspec)
+A modern, extensible framework for defining and enforcing security policies across your digital infrastructure.
+
+**Details:** ⭐ 64 `Go` `automation`, `compliance`, `grc`, `grc-engineering`, `policy-as-code`
+
+> 🤖 *Framework zur Definition und Durchsetzung von Policy-as-Code Sicherheitsregeln.*
 
 ### [BTPS-SecPack](https://github.com/OsbornePro/BTPS-SecPack)
 This repository contains a collection of PowerShell tools that can be utilized to protect and defend an environment based on the recommendations of multiple cyber security researchers at Microsoft. These tools were created with a small to medium size enterprise environment in mind as smaller organizations do not always have the type of funding available to overly spend on security. The goal of this project is to help add value to an smaller organizations security by creating more visibility for the average IT Administrator. Organizations with 1,000’s of devices may find that this entire suite does not apply to them.
 
 **Details:** ⭐ 53 `PowerShell` `wef`, `powershell`, `protections`, `cmdlets`, `blueteam`
 
-> 🤖 *PowerShell-Sicherheitsmodule zur defensiven Überwachung und Alarmierung.*
+> 🤖 *PowerShell-Sicherheits-Tools zum Schutz von Windows-Infrastrukturen.*
 
-### [hijack-agentic-ai](https://github.com/nmeisenzahl/hijack-agentic-ai)
-Showcasing how to hijack agentic AI using real‑world vulnerabilities
+### [vibeguard](https://github.com/majiayu000/vibeguard)
+Rust CLI with scoped review rules, native Bash and Git hooks, and installation diagnostics for Claude Code and Codex.
 
-**Details:** ⭐ 15 `Python`
+**Details:** ⭐ 43 `Rust` `claude-code`, `code-quality`, `codex`, `developer-tools`, `guardrails`
 
-> 🤖 *Demonstration von Schwachstellen und Hijacking-Vektoren in Agenten-Systemen.*
+> 🤖 *Guardrail-CLI für Claude Code und Codex zur Durchsetzung von Qualitätsregeln.*
 
-## 📂 CrowdStrike & Endpoint Protection Tools
+### [HardeningAudit](https://github.com/TheTechBeast8/HardeningAudit)
+Deployment scripts and a simple reports for CIS benchmarks 
 
-### [falconpy](https://github.com/CrowdStrike/falconpy)
-The CrowdStrike Falcon SDK for Python
+**Details:** ⭐ 33 `PowerShell`
 
-**Details:** ⭐ 523 `Python` `crowdstrike`, `oauth2`, `falconpy`, `python3`, `python38`
+> 🤖 *Skripte zur Auswertung und Überprüfung von CIS-Sicherheits-Benchmarks.*
 
-> 🤖 *Python SDK für die Interaktion mit den CrowdStrike Falcon APIs.*
+## 📂 Hardware, IoT & Embedded Systems
 
-### [psfalcon](https://github.com/CrowdStrike/psfalcon)
-PowerShell for CrowdStrike's OAuth2 APIs
+### [awesome-electronics](https://github.com/kitspace/awesome-electronics)
+A curated list of awesome resources for Electronic Engineers and hobbyists
 
-**Details:** ⭐ 497 `PowerShell` `crowdstrike`, `falcon`, `oauth2-client`, `powershell`, `powershell-module`
+**Details:** ⭐ 8,480 `awesome`, `electronics`, `hardware`, `pcb`, `kicad`
 
-> 🤖 *PowerShell-Modul für den Zugriff auf CrowdStrike Falcon REST-APIs.*
+> 🤖 *Ressourcenliste für Elektronik-Ingenieure und Hardware-Entwickler.*
 
-### [Highwind](https://github.com/chlaplan/Highwind)
-Troubleshooting MDE Workstations
+### [awesome-iot](https://github.com/HQarroum/awesome-iot)
+🤖 A curated list of awesome Internet of Things projects and resources.
 
-**Details:** ⭐ 52
+**Details:** ⭐ 4,589 `awesome-list`, `internet-of-things`, `iot`, `embedded-systems`, `hardware`
 
-> 🤖 *Fehlerbehebungs-Tool für Microsoft Defender for Endpoint (MDE).*
+> 🤖 *Kuratierte Liste von Projekten und Ressourcen zum Internet of Things.*
 
-### [foundry-sample-rapid-response](https://github.com/CrowdStrike/foundry-sample-rapid-response)
-Rapid Response sample Foundry app
+### [KiKit](https://github.com/yaqwsx/KiKit)
+Automation tools for KiCAD
 
-**Details:** ⭐ 21 `TypeScript` `falcon-foundry`
+**Details:** ⭐ 2,092 `Python` `kicad`, `pcb`, `automation`, `panelization`
 
-> 🤖 *Rapid-Response-Anwendung für die CrowdStrike Foundry Plattform.*
+> 🤖 *Automatisierungswerkzeuge für Panelisierung und PCB-Layouts in KiCad.*
 
-### [foundry-sample-mitre](https://github.com/CrowdStrike/foundry-sample-mitre)
-Triage with MITRE Attack sample Foundry app
+### [awesome-kicad](https://github.com/joanbono/awesome-kicad)
+A curated list of awesome KiCad plugins and resources
 
-**Details:** ⭐ 17 `CSS` `falcon-foundry`
+**Details:** ⭐ 675 `Python` `kicad`, `awesome`, `awesome-list`
 
-> 🤖 *CrowdStrike Foundry App zur Triage von MITRE ATT&CK Bedrohungen.*
+> 🤖 *Sammlung von Plugins und Ressourcen für die KiCad-Leiterplattenentwicklung.*
+
+### [PrintSphere](https://github.com/cptkirki/PrintSphere)
+Round ESP32-S3 printer companion for Bambu Lab: live status, progress ring, camera snapshots, cloud + LAN sync, with touch on a circular display.
+
+**Details:** ⭐ 336 `C` `bambulab`, `dashboard`, `display`, `esp32`, `esp32-idf`
+
+> 🤖 *ESP32-basiertes Display-Companion-Gerät für Bambu Lab 3D-Drucker.*
+
+### [PondEyes](https://github.com/davidkarnowski/PondEyes)
+PondEyes is a Python app for Mac/Linux that visualizes mm-wave human motion sensor data in real time. It uses PyGame and SVG room maps to track up to 3 targets via UART or MQTT. Features include CSV logging, playback, motion smoothing, speed-color mapping, and distance-based audio alerts.
+
+**Details:** ⭐ 313 `Python`
+
+> 🤖 *Anwendung zur Echtzeit-Visualisierung von Radar-Bewegungssensoren.*
+
+### [awesome-pcb-workflow](https://github.com/piyushbag/awesome-pcb-workflow)
+Open-source tools for the complete PCB design workflow: AI-assisted EDA, schematic capture, SPICE simulation, signal integrity, layout automation, DFM & fabrication CI/CD, hardware testing agents. OrCAD & KiCad compatible.
+
+**Details:** ⭐ 23 `Python` `awesome`, `eda`, `electronics`, `hardware`, `kicad`
+
+> 🤖 *Werkzeugkette für den PCB-Designprozess von Schaltplan bis Fertigung.*
+
+### [LongHive](https://github.com/evandiewald/LongHive)
+A smart beehive monitoring system using edge computing and the Helium protocol. 
+
+**Details:** ⭐ 12 `C++`
+
+> 🤖 *IoT-Bienenstock-Überwachungssystem auf Basis von Edge-Computing.*
+
+## 📂 Web-Scraping & Datenextraktion
+
+### [Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai)
+Python scraper based on AI
+
+**Details:** ⭐ 33,180 `Python` `scraping`, `scraping-python`, `llm`, `web-crawler`, `web-scraping`
+
+> 🤖 *KI-gestütztes Scraping-Framework zur strukturierten Extraktion von Webinhalten.*
+
+### [cli](https://github.com/googleworkspace/cli)
+ Community CLI for Google Workspace APIs.
+
+**Details:** ⭐ 32,843 `Rust` `google-workspace`, `agent-skills`, `ai-agent`, `automation`, `cli`
+
+> 🤖 *Kommandozeilen-Schnittstelle und Agenten-Skill für Firecrawl-Scraping.*
+
+### [gpt-researcher](https://github.com/assafelovic/gpt-researcher)
+An autonomous agent that conducts deep research on any data using any LLM providers
+
+**Details:** ⭐ 31,252 `Python` `ai`, `python`, `agent`, `automation`, `research`
+
+> 🤖 *Autonomer Agent für vertiefte Web-Recherche und Datenanalyse.*
+
+### [presidio](https://github.com/data-privacy-stack/presidio)
+An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.
+
+**Details:** ⭐ 12,408 `Python` `python`, `pii`, `privacy`, `data-anonymization`, `de-identification`
+
+> 🤖 *Framework zur Erkennung und Anonymisierung sensibler Daten (PII).*
+
+### [rendergit](https://github.com/karpathy/rendergit)
+Render any git repo into a single static HTML page for humans or LLMs
+
+**Details:** ⭐ 2,536 `Python`
+
+> 🤖 *Tool zur Konvertierung von Git-Repositories in LLM-lesbare HTML-Dateien.*
+
+### [german-ocr](https://github.com/Keyvanhardani/german-ocr)
+German-OCR is specifically trained to extract text from German documents including invoices, receipts, forms, and other business documents.
+
+**Details:** ⭐ 119 `Python` `fine-tuning`, `llm`, `lora`, `ocr`, `german-ocr`
+
+> 🤖 *Spezialisiertes Modell zur OCR-Texterkennung aus deutschen Dokumenten.*
 
 ---
 
@@ -1733,27 +1747,27 @@ Triage with MITRE Attack sample Foundry app
 
 | Kategorie | Anzahl |
 |-----------|--------|
-| Kuratierte Ressourcen-Listen (Awesome Lists) | 15 |
-| PowerShell-Administration & Windows-Tools | 14 |
-| KI-Agenten & Autonome Frameworks | 13 |
-| Agenten-Erweiterungen & Skill-Bibliotheken | 13 |
-| Entwickler-Assistenten & Terminal-Tools | 13 |
-| MCP-Protokoll & Server-Integrationen | 12 |
-| Workflow-Automatisierung & Cloud-Deployment | 12 |
-| LLM-Inferenz & Modell-Laufzeitumgebungen | 11 |
-| Netzwerk, Storage & Server-Dienste | 11 |
-| Design-Generierung & Visuelle Medien | 10 |
-| macOS-Systemwerkzeuge & Client-Management | 10 |
-| Anwendungs-Produktivität & Spezialsoftware | 10 |
-| Wissenssammlungen, Dokumentation & Lernmaterialien | 10 |
-| Kontext-Engineering & Spezifikationsgestützte Entwicklung | 9 |
-| RAG, Wissensdatenbanken & Daten-Verarbeitung | 9 |
-| Frontend-UI & Anwendungsentwicklung | 9 |
-| Entra ID & Identity Management | 9 |
-| Microsoft Intune & Endpoint Management | 9 |
-| System-Hardening & Sicherheits-Auditing | 9 |
-| Developer-CLI, SDKs & APIs | 9 |
-| Spiele, Emulation & Unterhaltung | 7 |
-| Offensive Security & Schwachstellen-Analyse | 6 |
-| CrowdStrike & Endpoint Protection Tools | 5 |
-| **Gesamt** | **235** |
+| Agenten-Erweiterungen & Skill-Kataloge | 13 |
+| PowerShell & Windows-Administration | 13 |
+| Cloud-Infrastruktur & DevOps-Automatisierung | 13 |
+| Software-Entwicklung & Web-Plattformen | 13 |
+| KI-Generierung für Design & Audio/Video | 12 |
+| Self-Hosted Anwendungen & Dokumentation | 12 |
+| Coding-Assistenten & Entwickler-Werkzeuge | 11 |
+| System-Werkzeuge, Ricing & Remote Management | 11 |
+| KI-Agenten & Autonome Frameworks | 10 |
+| Agenten-Orchestrierung & Laufzeitumgebungen | 10 |
+| Spec-Driven Development & Architektur-Modellierung | 10 |
+| Model Context Protocol (MCP) Infrastruktur | 10 |
+| LLM-Inferenz, RAG & Ausführungs-Engines | 10 |
+| Anwendungs-KI, Gedächtnis & Interaktion | 10 |
+| Cybersecurity, Pentesting & Security Audit | 10 |
+| Intune & Endpoint Management | 10 |
+| Unterhaltung, Medien & Games | 10 |
+| Microsoft Entra ID, Active Directory & Identity | 9 |
+| macOS System- & Flottenverwaltung | 9 |
+| Workflow-Automatisierung & PaaS-Deployment | 9 |
+| System-Hardening & Governance-Compliance | 8 |
+| Hardware, IoT & Embedded Systems | 8 |
+| Web-Scraping & Datenextraktion | 6 |
+| **Gesamt** | **237** |
